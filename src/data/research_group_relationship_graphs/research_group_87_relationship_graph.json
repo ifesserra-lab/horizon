@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-05T10:33:21.327425+00:00",
+        "generated_at": "2026-12-10T05:53:04.484955+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -53,14 +53,14 @@
                 "degree": 2
             },
             {
-                "id": 2731,
+                "id": 2736,
                 "name": "Claudia Rodrigues Muzy Fernandes",
                 "classification": "researcher",
                 "weighted_degree": 2,
                 "degree": 2
             },
             {
-                "id": 2732,
+                "id": 2737,
                 "name": "Willian Timóteo Oliveira",
                 "classification": "researcher",
                 "weighted_degree": 2,
@@ -73,6 +73,19 @@
         "multigraph": false,
         "graph": {},
         "nodes": [
+            {
+                "name": "Claudia Rodrigues Muzy Fernandes",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Viana",
+                "degree": 2,
+                "weighted_degree": 2,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 2736
+            },
             {
                 "name": "Rafael da Silva Marques Ferreira",
                 "classification": "researcher",
@@ -87,19 +100,6 @@
                 "id": 121
             },
             {
-                "name": "Claudia Rodrigues Muzy Fernandes",
-                "classification": "researcher",
-                "classification_confidence": "high",
-                "was_student": false,
-                "was_staff": true,
-                "campus_name": "Viana",
-                "degree": 2,
-                "weighted_degree": 2,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 2731
-            },
-            {
                 "name": "Willian Timóteo Oliveira",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -110,7 +110,7 @@
                 "weighted_degree": 2,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 2732
+                "id": 2737
             }
         ],
         "edges": [
@@ -122,8 +122,19 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 121,
-                "target": 2731
+                "source": 2736,
+                "target": 121
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2736,
+                "target": 2737
             },
             {
                 "weight": 1,
@@ -134,18 +145,7 @@
                     "research_group"
                 ],
                 "source": 121,
-                "target": 2732
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 2731,
-                "target": 2732
+                "target": 2737
             }
         ]
     }

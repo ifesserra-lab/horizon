@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-05T10:33:19.092051+00:00",
+        "generated_at": "2026-12-10T05:53:02.675824+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -42,8 +42,8 @@
             "advisorship": 0
         },
         "classification_distribution": {
-            "student": 2,
-            "researcher": 2
+            "researcher": 2,
+            "student": 2
         },
         "top_people_by_weighted_degree": [
             {
@@ -54,21 +54,21 @@
                 "degree": 3
             },
             {
-                "id": 1973,
+                "id": 1979,
                 "name": "Flavia Pereira Puget",
                 "classification": "researcher",
                 "weighted_degree": 3,
                 "degree": 3
             },
             {
-                "id": 1974,
+                "id": 1980,
                 "name": "Amanda Ribeiro dos Reis",
                 "classification": "student",
                 "weighted_degree": 3,
                 "degree": 3
             },
             {
-                "id": 1975,
+                "id": 1981,
                 "name": "Anna Maria Lopes Rodrigues da Silva",
                 "classification": "student",
                 "weighted_degree": 3,
@@ -82,7 +82,20 @@
         "graph": {},
         "nodes": [
             {
-                "name": "Anna Maria Lopes Rodrigues da Silva",
+                "name": "Flavia Pereira Puget",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Aracruz",
+                "degree": 3,
+                "weighted_degree": 3,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 1979
+            },
+            {
+                "name": "Amanda Ribeiro dos Reis",
                 "classification": "student",
                 "classification_confidence": "medium",
                 "was_student": true,
@@ -92,7 +105,7 @@
                 "weighted_degree": 3,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 1975
+                "id": 1980
             },
             {
                 "name": "Cezar Henrique Manzini Rodrigues",
@@ -108,7 +121,7 @@
                 "id": 61
             },
             {
-                "name": "Amanda Ribeiro dos Reis",
+                "name": "Anna Maria Lopes Rodrigues da Silva",
                 "classification": "student",
                 "classification_confidence": "medium",
                 "was_student": true,
@@ -118,20 +131,7 @@
                 "weighted_degree": 3,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 1974
-            },
-            {
-                "name": "Flavia Pereira Puget",
-                "classification": "researcher",
-                "classification_confidence": "high",
-                "was_student": false,
-                "was_staff": true,
-                "campus_name": "Aracruz",
-                "degree": 3,
-                "weighted_degree": 3,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 1973
+                "id": 1981
             }
         ],
         "edges": [
@@ -143,7 +143,7 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1975,
+                "source": 1979,
                 "target": 61
             },
             {
@@ -154,8 +154,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1975,
-                "target": 1973
+                "source": 1979,
+                "target": 1980
             },
             {
                 "weight": 1,
@@ -165,8 +165,30 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1975,
-                "target": 1974
+                "source": 1979,
+                "target": 1981
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 1980,
+                "target": 61
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 1980,
+                "target": 1981
             },
             {
                 "weight": 1,
@@ -177,29 +199,7 @@
                     "research_group"
                 ],
                 "source": 61,
-                "target": 1973
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 61,
-                "target": 1974
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 1974,
-                "target": 1973
+                "target": 1981
             }
         ]
     }

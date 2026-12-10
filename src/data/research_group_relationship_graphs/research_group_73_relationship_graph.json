@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-05T10:33:20.512758+00:00",
+        "generated_at": "2026-12-10T05:53:03.847335+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -46,14 +46,14 @@
         },
         "top_people_by_weighted_degree": [
             {
-                "id": 2481,
+                "id": 2486,
                 "name": "Laila de Oliveira Quadros",
                 "classification": "researcher",
                 "weighted_degree": 3,
                 "degree": 2
             },
             {
-                "id": 8502,
+                "id": 11007,
                 "name": "Ana Paola Laeber Costa",
                 "classification": "researcher",
                 "weighted_degree": 2,
@@ -74,19 +74,6 @@
         "graph": {},
         "nodes": [
             {
-                "name": "Laila de Oliveira Quadros",
-                "classification": "researcher",
-                "classification_confidence": "high",
-                "was_student": true,
-                "was_staff": true,
-                "campus_name": "Centro-Serrano",
-                "degree": 2,
-                "weighted_degree": 3,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 2481
-            },
-            {
                 "name": "Ana Paola Laeber Costa",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -97,7 +84,20 @@
                 "weighted_degree": 2,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
-                "id": 8502
+                "id": 11007
+            },
+            {
+                "name": "Laila de Oliveira Quadros",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": true,
+                "campus_name": "Centro-Serrano",
+                "degree": 2,
+                "weighted_degree": 3,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 2486
             },
             {
                 "name": "Samine de Almeida Benfica",
@@ -123,8 +123,8 @@
                     "initiative",
                     "advisorship"
                 ],
-                "source": 2481,
-                "target": 8502
+                "source": 11007,
+                "target": 2486
             },
             {
                 "weight": 1,
@@ -134,7 +134,7 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2481,
+                "source": 2486,
                 "target": 103
             }
         ]

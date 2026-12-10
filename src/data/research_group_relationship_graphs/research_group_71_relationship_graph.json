@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-05T10:33:20.422801+00:00",
+        "generated_at": "2026-12-10T05:53:03.777338+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -53,21 +53,21 @@
                 "degree": 3
             },
             {
-                "id": 1541,
+                "id": 1546,
                 "name": "Marcela Giacometti de Avelar",
                 "classification": "researcher",
                 "weighted_degree": 3,
                 "degree": 3
             },
             {
-                "id": 2472,
+                "id": 2477,
                 "name": "Gabriela Pereira Lubke Izoton",
                 "classification": "researcher",
                 "weighted_degree": 3,
                 "degree": 3
             },
             {
-                "id": 2473,
+                "id": 2478,
                 "name": "Marcos Hortolani Boldrim",
                 "classification": "researcher",
                 "weighted_degree": 3,
@@ -81,32 +81,6 @@
         "graph": {},
         "nodes": [
             {
-                "name": "Gabriela Pereira Lubke Izoton",
-                "classification": "researcher",
-                "classification_confidence": "high",
-                "was_student": false,
-                "was_staff": true,
-                "campus_name": "Nova Venécia",
-                "degree": 3,
-                "weighted_degree": 3,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 2472
-            },
-            {
-                "name": "Marcos Hortolani Boldrim",
-                "classification": "researcher",
-                "classification_confidence": "high",
-                "was_student": false,
-                "was_staff": true,
-                "campus_name": "Nova Venécia",
-                "degree": 3,
-                "weighted_degree": 3,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 2473
-            },
-            {
                 "name": "Marcela Giacometti de Avelar",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -117,7 +91,7 @@
                 "weighted_degree": 3,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 1541
+                "id": 1546
             },
             {
                 "name": "Morgana Moreschi",
@@ -131,6 +105,32 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 101
+            },
+            {
+                "name": "Marcos Hortolani Boldrim",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Nova Venécia",
+                "degree": 3,
+                "weighted_degree": 3,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 2478
+            },
+            {
+                "name": "Gabriela Pereira Lubke Izoton",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Nova Venécia",
+                "degree": 3,
+                "weighted_degree": 3,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 2477
             }
         ],
         "edges": [
@@ -142,7 +142,7 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2472,
+                "source": 1546,
                 "target": 101
             },
             {
@@ -153,8 +153,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2472,
-                "target": 1541
+                "source": 1546,
+                "target": 2477
             },
             {
                 "weight": 1,
@@ -164,8 +164,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2472,
-                "target": 2473
+                "source": 1546,
+                "target": 2478
             },
             {
                 "weight": 1,
@@ -175,8 +175,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2473,
-                "target": 101
+                "source": 101,
+                "target": 2477
             },
             {
                 "weight": 1,
@@ -186,8 +186,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2473,
-                "target": 1541
+                "source": 101,
+                "target": 2478
             },
             {
                 "weight": 1,
@@ -197,8 +197,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1541,
-                "target": 101
+                "source": 2478,
+                "target": 2477
             }
         ]
     }
