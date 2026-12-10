@@ -15,7 +15,7 @@ permissions:
   actions: write
 
 env:
-  ETL_OWNER: RafaelDeps
+  ETL_OWNER: ifesserra-lab
   ETL_REPO: horizon_etl
   ETL_BRANCH: main
   EXPORTS_DIR: data/exports
@@ -30,7 +30,7 @@ jobs:
           ref: ${{ github.ref }}
           fetch-depth: 0
 
-      # Os pacotes vem de RafaelDeps/horizon_etl@main (data/exports), publicados
+      # Os pacotes vem de ifesserra-lab/horizon_etl@main (data/exports), publicados
       # pelos workflows semanais do ETL (somente leitura; o ETL nao e alterado):
       #  - exports_parquet.zip (obrigatorio): tabelas e grafos em Parquet;
       #  - exports_canonical.zip (opcional): de onde vem so o que o Parquet nao
