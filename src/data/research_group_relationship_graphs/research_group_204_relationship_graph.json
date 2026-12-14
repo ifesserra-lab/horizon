@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-10T05:53:09.470428+00:00",
+        "generated_at": "2026-12-12T17:08:21.371038+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -42,12 +42,12 @@
             "advisorship": 1
         },
         "classification_distribution": {
-            "student": 2,
-            "researcher": 4
+            "researcher": 4,
+            "student": 2
         },
         "top_people_by_weighted_degree": [
             {
-                "id": 1231,
+                "id": 1229,
                 "name": "Gustavo Rigamonte Gasperazzo",
                 "classification": "student",
                 "weighted_degree": 7,
@@ -61,21 +61,21 @@
                 "degree": 4
             },
             {
-                "id": 2348,
+                "id": 2346,
                 "name": "Rodrigo Guedes dos Santos",
                 "classification": "researcher",
                 "weighted_degree": 5,
                 "degree": 4
             },
             {
-                "id": 3507,
+                "id": 3505,
                 "name": "Helder Roberto de Oliveira Rocha",
                 "classification": "researcher",
                 "weighted_degree": 4,
                 "degree": 4
             },
             {
-                "id": 4576,
+                "id": 4574,
                 "name": "João Lucas Brum Orecchio",
                 "classification": "student",
                 "weighted_degree": 4,
@@ -96,19 +96,6 @@
         "graph": {},
         "nodes": [
             {
-                "name": "João Lucas Brum Orecchio",
-                "classification": "student",
-                "classification_confidence": "medium",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": "Vitória",
-                "degree": 4,
-                "weighted_degree": 4,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 4576
-            },
-            {
                 "name": "Rodrigo Guedes dos Santos",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -119,7 +106,7 @@
                 "weighted_degree": 5,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 2348
+                "id": 2346
             },
             {
                 "name": "Gustavo Rigamonte Gasperazzo",
@@ -132,7 +119,7 @@
                 "weighted_degree": 7,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 1231
+                "id": 1229
             },
             {
                 "name": "Helder Roberto de Oliveira Rocha",
@@ -145,13 +132,13 @@
                 "weighted_degree": 4,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 3507
+                "id": 3505
             },
             {
                 "name": "Rodolfo Giacomim Mendes De Andrade",
                 "classification": "researcher",
                 "classification_confidence": "high",
-                "was_student": false,
+                "was_student": true,
                 "was_staff": true,
                 "campus_name": "Vitória",
                 "degree": 1,
@@ -159,6 +146,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 219
+            },
+            {
+                "name": "João Lucas Brum Orecchio",
+                "classification": "student",
+                "classification_confidence": "medium",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": "Vitória",
+                "degree": 4,
+                "weighted_degree": 4,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 4574
             },
             {
                 "name": "Leonardo Rodrigues de Araujo",
@@ -176,50 +176,6 @@
         ],
         "edges": [
             {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 4576,
-                "target": 287
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 4576,
-                "target": 1231
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 4576,
-                "target": 2348
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 4576,
-                "target": 3507
-            },
-            {
                 "weight": 2,
                 "initiative_count": 0,
                 "research_group_count": 2,
@@ -227,7 +183,7 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2348,
+                "source": 2346,
                 "target": 287
             },
             {
@@ -238,8 +194,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2348,
-                "target": 1231
+                "source": 2346,
+                "target": 1229
             },
             {
                 "weight": 1,
@@ -249,8 +205,19 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 2348,
-                "target": 3507
+                "source": 2346,
+                "target": 3505
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2346,
+                "target": 4574
             },
             {
                 "weight": 3,
@@ -262,7 +229,7 @@
                     "research_group",
                     "advisorship"
                 ],
-                "source": 1231,
+                "source": 1229,
                 "target": 219
             },
             {
@@ -273,7 +240,7 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1231,
+                "source": 1229,
                 "target": 287
             },
             {
@@ -284,8 +251,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1231,
-                "target": 3507
+                "source": 1229,
+                "target": 3505
             },
             {
                 "weight": 1,
@@ -295,7 +262,40 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 3507,
+                "source": 1229,
+                "target": 4574
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 3505,
+                "target": 287
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 3505,
+                "target": 4574
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 4574,
                 "target": 287
             }
         ]

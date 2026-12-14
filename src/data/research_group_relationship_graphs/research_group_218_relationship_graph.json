@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-10T05:53:10.066875+00:00",
+        "generated_at": "2026-12-12T17:08:21.959694+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -54,14 +54,14 @@
                 "degree": 2
             },
             {
-                "id": 4818,
+                "id": 4816,
                 "name": "Daniela Alves Silva Serute",
                 "classification": "researcher",
                 "weighted_degree": 2,
                 "degree": 2
             },
             {
-                "id": 4819,
+                "id": 4817,
                 "name": "João Pedro Sartori Alves",
                 "classification": "student",
                 "weighted_degree": 2,
@@ -74,6 +74,19 @@
         "multigraph": false,
         "graph": {},
         "nodes": [
+            {
+                "name": "Daniela Alves Silva Serute",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Guarapari",
+                "degree": 2,
+                "weighted_degree": 2,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 4816
+            },
             {
                 "name": "Marcelo Serute",
                 "classification": "researcher",
@@ -88,19 +101,6 @@
                 "id": 305
             },
             {
-                "name": "Daniela Alves Silva Serute",
-                "classification": "researcher",
-                "classification_confidence": "high",
-                "was_student": false,
-                "was_staff": true,
-                "campus_name": "Guarapari",
-                "degree": 2,
-                "weighted_degree": 2,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 4818
-            },
-            {
                 "name": "João Pedro Sartori Alves",
                 "classification": "student",
                 "classification_confidence": "medium",
@@ -111,7 +111,7 @@
                 "weighted_degree": 2,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 4819
+                "id": 4817
             }
         ],
         "edges": [
@@ -123,8 +123,19 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 305,
-                "target": 4818
+                "source": 4816,
+                "target": 305
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 4816,
+                "target": 4817
             },
             {
                 "weight": 1,
@@ -135,18 +146,7 @@
                     "research_group"
                 ],
                 "source": 305,
-                "target": 4819
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 4818,
-                "target": 4819
+                "target": 4817
             }
         ]
     }

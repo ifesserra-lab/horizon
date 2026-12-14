@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-10T05:53:09.435366+00:00",
+        "generated_at": "2026-12-12T17:08:21.335506+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -53,14 +53,14 @@
                 "degree": 2
             },
             {
-                "id": 1094,
+                "id": 1092,
                 "name": "Paola Angélica Dias dos Santos",
                 "classification": "researcher",
                 "weighted_degree": 2,
                 "degree": 2
             },
             {
-                "id": 4575,
+                "id": 4573,
                 "name": "Samira Gomes Brandão",
                 "classification": "researcher",
                 "weighted_degree": 2,
@@ -84,7 +84,20 @@
                 "weighted_degree": 2,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 1094
+                "id": 1092
+            },
+            {
+                "name": "Samira Gomes Brandão",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Vitória",
+                "degree": 2,
+                "weighted_degree": 2,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 4573
             },
             {
                 "name": "Kinglston Soares",
@@ -98,19 +111,6 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 286
-            },
-            {
-                "name": "Samira Gomes Brandão",
-                "classification": "researcher",
-                "classification_confidence": "high",
-                "was_student": false,
-                "was_staff": true,
-                "campus_name": "Vitória",
-                "degree": 2,
-                "weighted_degree": 2,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 4575
             }
         ],
         "edges": [
@@ -122,7 +122,7 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1094,
+                "source": 1092,
                 "target": 286
             },
             {
@@ -133,8 +133,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1094,
-                "target": 4575
+                "source": 1092,
+                "target": 4573
             },
             {
                 "weight": 1,
@@ -144,8 +144,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 286,
-                "target": 4575
+                "source": 4573,
+                "target": 286
             }
         ]
     }

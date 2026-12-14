@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-10T05:53:02.675824+00:00",
+        "generated_at": "2026-12-12T17:08:14.691563+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -54,21 +54,21 @@
                 "degree": 3
             },
             {
-                "id": 1979,
+                "id": 1977,
                 "name": "Flavia Pereira Puget",
                 "classification": "researcher",
                 "weighted_degree": 3,
                 "degree": 3
             },
             {
-                "id": 1980,
+                "id": 1978,
                 "name": "Amanda Ribeiro dos Reis",
                 "classification": "student",
                 "weighted_degree": 3,
                 "degree": 3
             },
             {
-                "id": 1981,
+                "id": 1979,
                 "name": "Anna Maria Lopes Rodrigues da Silva",
                 "classification": "student",
                 "weighted_degree": 3,
@@ -92,7 +92,7 @@
                 "weighted_degree": 3,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 1979
+                "id": 1977
             },
             {
                 "name": "Amanda Ribeiro dos Reis",
@@ -105,7 +105,20 @@
                 "weighted_degree": 3,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
-                "id": 1980
+                "id": 1978
+            },
+            {
+                "name": "Anna Maria Lopes Rodrigues da Silva",
+                "classification": "student",
+                "classification_confidence": "medium",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": "Aracruz",
+                "degree": 3,
+                "weighted_degree": 3,
+                "is_group_member": true,
+                "is_advisorship_neighbor": false,
+                "id": 1979
             },
             {
                 "name": "Cezar Henrique Manzini Rodrigues",
@@ -119,19 +132,6 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 61
-            },
-            {
-                "name": "Anna Maria Lopes Rodrigues da Silva",
-                "classification": "student",
-                "classification_confidence": "medium",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": "Aracruz",
-                "degree": 3,
-                "weighted_degree": 3,
-                "is_group_member": true,
-                "is_advisorship_neighbor": false,
-                "id": 1981
             }
         ],
         "edges": [
@@ -143,7 +143,7 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1979,
+                "source": 1977,
                 "target": 61
             },
             {
@@ -154,8 +154,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1979,
-                "target": 1980
+                "source": 1977,
+                "target": 1978
             },
             {
                 "weight": 1,
@@ -165,8 +165,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1979,
-                "target": 1981
+                "source": 1977,
+                "target": 1979
             },
             {
                 "weight": 1,
@@ -176,7 +176,7 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1980,
+                "source": 1978,
                 "target": 61
             },
             {
@@ -187,8 +187,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 1980,
-                "target": 1981
+                "source": 1978,
+                "target": 1979
             },
             {
                 "weight": 1,
@@ -198,8 +198,8 @@
                 "relation_types": [
                     "research_group"
                 ],
-                "source": 61,
-                "target": 1981
+                "source": 1979,
+                "target": 61
             }
         ]
     }
