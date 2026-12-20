@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12T17:08:22.988158+00:00",
+        "generated_at": "2026-12-19T08:01:57.701644+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -34,10 +34,10 @@
         "relation_event_totals": {
             "initiative": 270,
             "research_group": 867,
-            "advisorship": 117
+            "advisorship": 118
         },
         "edge_relation_presence": {
-            "initiative": 159,
+            "initiative": 160,
             "research_group": 721,
             "advisorship": 98
         },
@@ -85,7 +85,7 @@
                 "id": 83,
                 "name": "Ednaldo Miranda De Oliveira",
                 "classification": "researcher",
-                "weighted_degree": 65,
+                "weighted_degree": 66,
                 "degree": 27
             },
             {
@@ -183,7 +183,7 @@
                 "id": 5198,
                 "name": "Hugo Felipe Quintela",
                 "classification": "researcher",
-                "weighted_degree": 45,
+                "weighted_degree": 46,
                 "degree": 39
             }
         ]
@@ -500,7 +500,7 @@
                 "was_staff": true,
                 "campus_name": "Santa Teresa",
                 "degree": 39,
-                "weighted_degree": 45,
+                "weighted_degree": 46,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 5198
@@ -565,7 +565,7 @@
                 "was_staff": true,
                 "campus_name": "Santa Teresa",
                 "degree": 27,
-                "weighted_degree": 65,
+                "weighted_degree": 66,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 83
@@ -3193,6 +3193,18 @@
                 "target": 14557
             },
             {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 5198,
+                "target": 83
+            },
+            {
                 "weight": 1,
                 "initiative_count": 0,
                 "research_group_count": 1,
@@ -3510,17 +3522,6 @@
                 ],
                 "source": 5198,
                 "target": 5207
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 5198,
-                "target": 83
             },
             {
                 "weight": 2,
@@ -8206,9 +8207,9 @@
             },
             {
                 "weight": 5,
-                "initiative_count": 3,
+                "initiative_count": 2,
                 "research_group_count": 1,
-                "advisorship_count": 1,
+                "advisorship_count": 2,
                 "relation_types": [
                     "initiative",
                     "research_group",

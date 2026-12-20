@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12T17:08:25.329805+00:00",
+        "generated_at": "2026-12-19T08:02:00.379833+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -32,14 +32,14 @@
         "connected_components": 1,
         "largest_component_size": 277,
         "relation_event_totals": {
-            "initiative": 1092,
+            "initiative": 1093,
             "research_group": 1662,
-            "advisorship": 347
+            "advisorship": 348
         },
         "edge_relation_presence": {
-            "initiative": 638,
+            "initiative": 639,
             "research_group": 1574,
-            "advisorship": 284
+            "advisorship": 285
         },
         "classification_distribution": {
             "student": 246,
@@ -145,6 +145,13 @@
                 "degree": 47
             },
             {
+                "id": 4203,
+                "name": "Robson Santos Gobbi",
+                "classification": "researcher",
+                "weighted_degree": 78,
+                "degree": 54
+            },
+            {
                 "id": 4214,
                 "name": "Lucas Origgi",
                 "classification": "student",
@@ -164,13 +171,6 @@
                 "classification": "student",
                 "weighted_degree": 77,
                 "degree": 61
-            },
-            {
-                "id": 4203,
-                "name": "Robson Santos Gobbi",
-                "classification": "researcher",
-                "weighted_degree": 76,
-                "degree": 54
             },
             {
                 "id": 5288,
@@ -1072,7 +1072,7 @@
                 "was_staff": true,
                 "campus_name": "São Mateus",
                 "degree": 54,
-                "weighted_degree": 76,
+                "weighted_degree": 78,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 4203
@@ -3399,7 +3399,7 @@
                 "was_staff": false,
                 "campus_name": "São Mateus",
                 "degree": 47,
-                "weighted_degree": 51,
+                "weighted_degree": 53,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 6101
@@ -9688,6 +9688,19 @@
                 "target": 3367
             },
             {
+                "weight": 3,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "research_group",
+                    "advisorship"
+                ],
+                "source": 4203,
+                "target": 6101
+            },
+            {
                 "weight": 2,
                 "initiative_count": 0,
                 "research_group_count": 2,
@@ -9851,17 +9864,6 @@
                 ],
                 "source": 4203,
                 "target": 6100
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 4203,
-                "target": 6101
             },
             {
                 "weight": 1,

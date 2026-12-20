@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12T17:08:14.287393+00:00",
+        "generated_at": "2026-12-19T08:01:47.904286+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Desenvolvimento de Sistemas e modelagens em tecnologia mecânica e de materiais",
                 "short_name": null,
                 "member_count": 6,
-                "expanded_node_count": 137,
-                "advisorship_neighbor_count": 131
+                "expanded_node_count": 138,
+                "advisorship_neighbor_count": 132
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 137,
-        "edges": 983,
+        "nodes": 138,
+        "edges": 984,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 137,
+        "largest_component_size": 138,
         "relation_event_totals": {
-            "initiative": 200,
+            "initiative": 201,
             "research_group": 900,
-            "advisorship": 164
+            "advisorship": 165
         },
         "edge_relation_presence": {
-            "initiative": 147,
+            "initiative": 148,
             "research_group": 889,
-            "advisorship": 133
+            "advisorship": 134
         },
         "classification_distribution": {
-            "student": 126,
+            "student": 127,
             "researcher": 11
         },
         "top_people_by_weighted_degree": [
@@ -50,8 +50,8 @@
                 "id": 338,
                 "name": "André Gustavo De Sousa Galdino",
                 "classification": "researcher",
-                "weighted_degree": 398,
-                "degree": 136
+                "weighted_degree": 400,
+                "degree": 137
             },
             {
                 "id": 5261,
@@ -1026,6 +1026,19 @@
                 "id": 17175
             },
             {
+                "name": "Samuel Vallandro de Oliveira",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 20267
+            },
+            {
                 "name": "Edemir Carlos Camargo de Menezes",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -1071,8 +1084,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Vitória",
-                "degree": 136,
-                "weighted_degree": 398,
+                "degree": 137,
+                "weighted_degree": 400,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 338
@@ -12068,6 +12081,18 @@
                     "advisorship"
                 ],
                 "source": 17175,
+                "target": 338
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 20267,
                 "target": 338
             },
             {

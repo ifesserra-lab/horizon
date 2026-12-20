@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12T17:08:15.929693+00:00",
+        "generated_at": "2026-12-19T08:01:49.924133+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -27,17 +27,17 @@
     },
     "graph_stats": {
         "nodes": 141,
-        "edges": 543,
+        "edges": 544,
         "isolated_nodes": 0,
         "connected_components": 1,
         "largest_component_size": 141,
         "relation_event_totals": {
-            "initiative": 253,
+            "initiative": 254,
             "research_group": 429,
             "advisorship": 159
         },
         "edge_relation_presence": {
-            "initiative": 177,
+            "initiative": 178,
             "research_group": 389,
             "advisorship": 136
         },
@@ -85,8 +85,8 @@
                 "id": 2497,
                 "name": "Dayane Santos de Souza Barbosa",
                 "classification": "researcher",
-                "weighted_degree": 56,
-                "degree": 35
+                "weighted_degree": 57,
+                "degree": 36
             },
             {
                 "id": 105,
@@ -209,12 +209,12 @@
             {
                 "name": "Nathalia Alexandre de Oliveira",
                 "classification": "student",
-                "classification_confidence": "high",
+                "classification_confidence": "medium",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
-                "degree": 1,
-                "weighted_degree": 2,
+                "degree": 2,
+                "weighted_degree": 3,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 15905
@@ -1682,8 +1682,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Itapina",
-                "degree": 35,
-                "weighted_degree": 56,
+                "degree": 36,
+                "weighted_degree": 57,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 2497
@@ -2051,6 +2051,17 @@
                 ],
                 "source": 15905,
                 "target": 2498
+            },
+            {
+                "weight": 1,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 15905,
+                "target": 2497
             },
             {
                 "weight": 3,

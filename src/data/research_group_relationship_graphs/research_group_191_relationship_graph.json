@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12T17:08:20.808850+00:00",
+        "generated_at": "2026-12-19T08:01:55.365834+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Grupo de Pesquisa em Robótica e Automação Industrial",
                 "short_name": "GPRAI",
                 "member_count": 85,
-                "expanded_node_count": 196,
-                "advisorship_neighbor_count": 111
+                "expanded_node_count": 198,
+                "advisorship_neighbor_count": 113
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 196,
-        "edges": 3750,
+        "nodes": 198,
+        "edges": 3755,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 196,
+        "largest_component_size": 198,
         "relation_event_totals": {
-            "initiative": 467,
+            "initiative": 478,
             "research_group": 3640,
-            "advisorship": 165
+            "advisorship": 168
         },
         "edge_relation_presence": {
-            "initiative": 262,
+            "initiative": 268,
             "research_group": 3611,
-            "advisorship": 149
+            "advisorship": 152
         },
         "classification_distribution": {
-            "student": 158,
+            "student": 160,
             "researcher": 38
         },
         "top_people_by_weighted_degree": [
@@ -82,6 +82,13 @@
                 "degree": 87
             },
             {
+                "id": 2100,
+                "name": "Carlos Jones Rebello Junior",
+                "classification": "researcher",
+                "weighted_degree": 112,
+                "degree": 89
+            },
+            {
                 "id": 3725,
                 "name": "Tales Costa de Freitas",
                 "classification": "researcher",
@@ -115,13 +122,6 @@
                 "classification": "researcher",
                 "weighted_degree": 103,
                 "degree": 84
-            },
-            {
-                "id": 2100,
-                "name": "Carlos Jones Rebello Junior",
-                "classification": "researcher",
-                "weighted_degree": 103,
-                "degree": 87
             },
             {
                 "id": 2080,
@@ -681,8 +681,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Linhares",
-                "degree": 87,
-                "weighted_degree": 103,
+                "degree": 89,
+                "weighted_degree": 112,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 2100
@@ -740,6 +740,32 @@
                 "id": 13366
             },
             {
+                "name": "Luis Felipe Tetzner de Oliveira",
+                "classification": "student",
+                "classification_confidence": "medium",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 4,
+                "weighted_degree": 10,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 12345
+            },
+            {
+                "name": "Vitor Gregory Rodrigues e Silva",
+                "classification": "student",
+                "classification_confidence": "medium",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 5,
+                "weighted_degree": 6,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 12346
+            },
+            {
                 "name": "Julio Cesar Marcarini",
                 "classification": "student",
                 "classification_confidence": "high",
@@ -751,19 +777,6 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 13367
-            },
-            {
-                "name": "Vitor Gregory Rodrigues e Silva",
-                "classification": "student",
-                "classification_confidence": "medium",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": null,
-                "degree": 4,
-                "weighted_degree": 5,
-                "is_group_member": false,
-                "is_advisorship_neighbor": true,
-                "id": 12346
             },
             {
                 "name": "Lívia de Jesus Souza",
@@ -805,19 +818,6 @@
                 "id": 13370
             },
             {
-                "name": "Gabriel Miranda Moro",
-                "classification": "student",
-                "classification_confidence": "high",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": null,
-                "degree": 1,
-                "weighted_degree": 4,
-                "is_group_member": false,
-                "is_advisorship_neighbor": true,
-                "id": 13371
-            },
-            {
                 "name": "Netalianne Mitchelle Fagundes Heringer",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -829,6 +829,19 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 2111
+            },
+            {
+                "name": "Gabriel Miranda Moro",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 4,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 13371
             },
             {
                 "name": "Alessandro Borges de Aguiar",
@@ -857,19 +870,6 @@
                 "id": 13373
             },
             {
-                "name": "Lucas Menezes Goetze",
-                "classification": "student",
-                "classification_confidence": "high",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": null,
-                "degree": 2,
-                "weighted_degree": 4,
-                "is_group_member": false,
-                "is_advisorship_neighbor": true,
-                "id": 13374
-            },
-            {
                 "name": "Jardel Merlim Faria",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -881,6 +881,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 5699
+            },
+            {
+                "name": "Lucas Menezes Goetze",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 2,
+                "weighted_degree": 4,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 13374
             },
             {
                 "name": "Lorena Miller Dambrós",
@@ -998,19 +1011,6 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 16972
-            },
-            {
-                "name": "Denis Lúcio Jorge",
-                "classification": "student",
-                "classification_confidence": "high",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": null,
-                "degree": 1,
-                "weighted_degree": 2,
-                "is_group_member": false,
-                "is_advisorship_neighbor": true,
-                "id": 17988
             },
             {
                 "name": "Alex Santos Souza",
@@ -1826,7 +1826,7 @@
                 "was_staff": false,
                 "campus_name": "Linhares",
                 "degree": 84,
-                "weighted_degree": 86,
+                "weighted_degree": 88,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 4356
@@ -2423,8 +2423,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Linhares",
-                "degree": 85,
-                "weighted_degree": 89,
+                "degree": 86,
+                "weighted_degree": 91,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 4399
@@ -2436,8 +2436,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Linhares",
-                "degree": 85,
-                "weighted_degree": 91,
+                "degree": 86,
+                "weighted_degree": 93,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 4400
@@ -2454,6 +2454,19 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 4401
+            },
+            {
+                "name": "Sérgio Augusto Ricato Musso",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 20269
             },
             {
                 "name": "Larson Recla Pessotti",
@@ -2623,6 +2636,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 17457
+            },
+            {
+                "name": "Denis Lúcio Jorge",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 17988
             },
             {
                 "name": "Lucas Laporti Pinto",
@@ -4247,6 +4273,18 @@
                 "target": 4400
             },
             {
+                "weight": 5,
+                "initiative_count": 4,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 2100,
+                "target": 12345
+            },
+            {
                 "weight": 1,
                 "initiative_count": 1,
                 "research_group_count": 0,
@@ -4256,6 +4294,31 @@
                 ],
                 "source": 2100,
                 "target": 12346
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 2100,
+                "target": 20269
+            },
+            {
+                "weight": 3,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "research_group",
+                    "advisorship"
+                ],
+                "source": 2100,
+                "target": 4356
             },
             {
                 "weight": 2,
@@ -4619,17 +4682,6 @@
                 ],
                 "source": 2100,
                 "target": 4355
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 2100,
-                "target": 4356
             },
             {
                 "weight": 1,
@@ -5153,15 +5205,36 @@
             },
             {
                 "weight": 2,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 12345,
+                "target": 4399
+            },
+            {
+                "weight": 2,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 12345,
+                "target": 4400
+            },
+            {
+                "weight": 1,
                 "initiative_count": 1,
                 "research_group_count": 0,
-                "advisorship_count": 1,
+                "advisorship_count": 0,
                 "relation_types": [
-                    "initiative",
-                    "advisorship"
+                    "initiative"
                 ],
-                "source": 13367,
-                "target": 4349
+                "source": 12345,
+                "target": 12346
             },
             {
                 "weight": 1,
@@ -5198,6 +5271,18 @@
                 "target": 4349
             },
             {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 13367,
+                "target": 4349
+            },
+            {
                 "weight": 4,
                 "initiative_count": 2,
                 "research_group_count": 0,
@@ -5231,18 +5316,6 @@
                     "advisorship"
                 ],
                 "source": 13370,
-                "target": 4349
-            },
-            {
-                "weight": 4,
-                "initiative_count": 2,
-                "research_group_count": 0,
-                "advisorship_count": 2,
-                "relation_types": [
-                    "initiative",
-                    "advisorship"
-                ],
-                "source": 13371,
                 "target": 4349
             },
             {
@@ -6187,6 +6260,18 @@
                 "target": 4401
             },
             {
+                "weight": 4,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 2,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 13371,
+                "target": 4349
+            },
+            {
                 "weight": 2,
                 "initiative_count": 1,
                 "research_group_count": 0,
@@ -6231,6 +6316,18 @@
                     "initiative",
                     "advisorship"
                 ],
+                "source": 5699,
+                "target": 4343
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
                 "source": 13374,
                 "target": 4349
             },
@@ -6245,18 +6342,6 @@
                 ],
                 "source": 13374,
                 "target": 4329
-            },
-            {
-                "weight": 2,
-                "initiative_count": 1,
-                "research_group_count": 0,
-                "advisorship_count": 1,
-                "relation_types": [
-                    "initiative",
-                    "advisorship"
-                ],
-                "source": 5699,
-                "target": 4343
             },
             {
                 "weight": 3,
@@ -6388,18 +6473,6 @@
                 ],
                 "source": 16972,
                 "target": 273
-            },
-            {
-                "weight": 2,
-                "initiative_count": 1,
-                "research_group_count": 0,
-                "advisorship_count": 1,
-                "relation_types": [
-                    "initiative",
-                    "advisorship"
-                ],
-                "source": 17988,
-                "target": 3725
             },
             {
                 "weight": 2,
@@ -6554,7 +6627,7 @@
                     "advisorship"
                 ],
                 "source": 123,
-                "target": 4386
+                "target": 4362
             },
             {
                 "weight": 2,
@@ -6566,7 +6639,7 @@
                     "advisorship"
                 ],
                 "source": 123,
-                "target": 4362
+                "target": 4386
             },
             {
                 "weight": 2,
@@ -7724,6 +7797,18 @@
                 ],
                 "source": 3725,
                 "target": 17987
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 3725,
+                "target": 17988
             },
             {
                 "weight": 2,
