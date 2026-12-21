@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:59.575844+00:00",
+        "generated_at": "2026-12-21T14:57:53.379756+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -32,8 +32,8 @@
         "connected_components": 1,
         "largest_component_size": 63,
         "relation_event_totals": {
-            "initiative": 331,
-            "research_group": 160,
+            "initiative": 330,
+            "research_group": 159,
             "advisorship": 87
         },
         "edge_relation_presence": {
@@ -71,7 +71,7 @@
                 "id": 378,
                 "name": "Wallas Gusmao Thomas",
                 "classification": "researcher",
-                "weighted_degree": 81,
+                "weighted_degree": 79,
                 "degree": 31
             },
             {
@@ -285,6 +285,19 @@
                 "id": 907
             },
             {
+                "name": "Jussara Farias Fardin",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Serra",
+                "degree": 5,
+                "weighted_degree": 7,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 2824
+            },
+            {
                 "name": "André Athaydes Martins",
                 "classification": "student",
                 "classification_confidence": "medium",
@@ -465,19 +478,6 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 16827
-            },
-            {
-                "name": "Jose Leandro Felix Salles",
-                "classification": "researcher",
-                "classification_confidence": "high",
-                "was_student": true,
-                "was_staff": true,
-                "campus_name": "Serra",
-                "degree": 5,
-                "weighted_degree": 9,
-                "is_group_member": false,
-                "is_advisorship_neighbor": true,
-                "id": 2750
             },
             {
                 "name": "Leticia Comissário da Silva",
@@ -994,7 +994,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 31,
-                "weighted_degree": 81,
+                "weighted_degree": 79,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 378
@@ -1711,6 +1711,63 @@
             },
             {
                 "weight": 3,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "research_group",
+                    "advisorship"
+                ],
+                "source": 2824,
+                "target": 378
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2824,
+                "target": 377
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2824,
+                "target": 581
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2824,
+                "target": 684
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2824,
+                "target": 2039
+            },
+            {
+                "weight": 3,
                 "initiative_count": 2,
                 "research_group_count": 0,
                 "advisorship_count": 1,
@@ -2201,17 +2258,6 @@
                     "research_group"
                 ],
                 "source": 2039,
-                "target": 2750
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 2039,
                 "target": 873
             },
             {
@@ -2558,17 +2604,6 @@
                 "target": 1004
             },
             {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 684,
-                "target": 2750
-            },
-            {
                 "weight": 21,
                 "initiative_count": 12,
                 "research_group_count": 1,
@@ -2785,41 +2820,6 @@
                 ],
                 "source": 16827,
                 "target": 379
-            },
-            {
-                "weight": 5,
-                "initiative_count": 2,
-                "research_group_count": 2,
-                "advisorship_count": 1,
-                "relation_types": [
-                    "initiative",
-                    "research_group",
-                    "advisorship"
-                ],
-                "source": 2750,
-                "target": 378
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 2750,
-                "target": 377
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 2750,
-                "target": 581
             },
             {
                 "weight": 2,

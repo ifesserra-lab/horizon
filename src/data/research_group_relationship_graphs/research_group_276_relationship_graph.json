@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:59.846835+00:00",
+        "generated_at": "2026-12-21T14:57:53.684977+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -32,7 +32,7 @@
         "connected_components": 1,
         "largest_component_size": 215,
         "relation_event_totals": {
-            "initiative": 553,
+            "initiative": 554,
             "research_group": 328,
             "advisorship": 258
         },
@@ -71,7 +71,7 @@
                 "id": 697,
                 "name": "Cassius Zanetti Resende",
                 "classification": "researcher",
-                "weighted_degree": 147,
+                "weighted_degree": 148,
                 "degree": 61
             },
             {
@@ -124,18 +124,18 @@
                 "degree": 17
             },
             {
+                "id": 5841,
+                "name": "Teodiano Freire Bastos Filho",
+                "classification": "researcher",
+                "weighted_degree": 28,
+                "degree": 18
+            },
+            {
                 "id": 684,
                 "name": "Leandro Melo de Sa",
                 "classification": "researcher",
                 "weighted_degree": 27,
                 "degree": 15
-            },
-            {
-                "id": 5841,
-                "name": "Teodiano Freire Bastos Filho",
-                "classification": "researcher",
-                "weighted_degree": 27,
-                "degree": 18
             },
             {
                 "id": 2750,
@@ -508,7 +508,7 @@
             {
                 "name": "Tiago Augusto Duque Gomes da Costa",
                 "classification": "student",
-                "classification_confidence": "high",
+                "classification_confidence": "medium",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
@@ -1293,7 +1293,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 61,
-                "weighted_degree": 147,
+                "weighted_degree": 148,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 697
@@ -1605,7 +1605,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 18,
-                "weighted_degree": 27,
+                "weighted_degree": 28,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 5841
@@ -7032,6 +7032,19 @@
                 "target": 726
             },
             {
+                "weight": 4,
+                "initiative_count": 2,
+                "research_group_count": 1,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "research_group",
+                    "advisorship"
+                ],
+                "source": 697,
+                "target": 5841
+            },
+            {
                 "weight": 2,
                 "initiative_count": 1,
                 "research_group_count": 1,
@@ -7163,19 +7176,6 @@
                 ],
                 "source": 697,
                 "target": 18987
-            },
-            {
-                "weight": 3,
-                "initiative_count": 1,
-                "research_group_count": 1,
-                "advisorship_count": 1,
-                "relation_types": [
-                    "initiative",
-                    "research_group",
-                    "advisorship"
-                ],
-                "source": 697,
-                "target": 5841
             },
             {
                 "weight": 1,

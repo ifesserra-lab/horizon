@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:58.514381+00:00",
+        "generated_at": "2026-12-21T14:57:52.152490+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Núcleo Bakhtiniano de Pesquisas em Leitura",
                 "short_name": null,
                 "member_count": 45,
-                "expanded_node_count": 47,
-                "advisorship_neighbor_count": 2
+                "expanded_node_count": 48,
+                "advisorship_neighbor_count": 3
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 47,
-        "edges": 993,
+        "nodes": 48,
+        "edges": 994,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 47,
+        "largest_component_size": 48,
         "relation_event_totals": {
-            "initiative": 3,
+            "initiative": 4,
             "research_group": 1037,
-            "advisorship": 3
+            "advisorship": 4
         },
         "edge_relation_presence": {
-            "initiative": 3,
+            "initiative": 4,
             "research_group": 991,
-            "advisorship": 3
+            "advisorship": 4
         },
         "classification_distribution": {
-            "researcher": 47
+            "researcher": 48
         },
         "top_people_by_weighted_degree": [
             {
@@ -130,6 +130,13 @@
                 "degree": 45
             },
             {
+                "id": 5507,
+                "name": "Jacimara Ribeiro Merízio Cardozo",
+                "classification": "researcher",
+                "weighted_degree": 46,
+                "degree": 45
+            },
+            {
                 "id": 5516,
                 "name": "Magda Simone Tiradentes",
                 "classification": "researcher",
@@ -174,13 +181,6 @@
             {
                 "id": 3354,
                 "name": "Mayelli Caldas de Castro",
-                "classification": "researcher",
-                "weighted_degree": 44,
-                "degree": 44
-            },
-            {
-                "id": 4239,
-                "name": "Anna Christina Alcoforado Corrêa",
                 "classification": "researcher",
                 "weighted_degree": 44,
                 "degree": 44
@@ -235,11 +235,11 @@
                 "name": "Jacimara Ribeiro Merízio Cardozo",
                 "classification": "researcher",
                 "classification_confidence": "high",
-                "was_student": false,
+                "was_student": true,
                 "was_staff": true,
                 "campus_name": "Vitória",
-                "degree": 44,
-                "weighted_degree": 44,
+                "degree": 45,
+                "weighted_degree": 46,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 5507
@@ -633,6 +633,19 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 1087
+            },
+            {
+                "name": "Ricardo Ramos Costa",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Montanha",
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 3805
             },
             {
                 "name": "Letícia Queiroz De Carvalho",
@@ -2223,6 +2236,18 @@
                 ],
                 "source": 5506,
                 "target": 5529
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 5507,
+                "target": 3805
             },
             {
                 "weight": 1,

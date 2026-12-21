@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:49.331829+00:00",
+        "generated_at": "2026-12-21T14:57:41.610627+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Engenharia Agrícola e Recursos Hídricos",
                 "short_name": null,
                 "member_count": 15,
-                "expanded_node_count": 151,
-                "advisorship_neighbor_count": 136
+                "expanded_node_count": 155,
+                "advisorship_neighbor_count": 140
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 151,
-        "edges": 332,
+        "nodes": 155,
+        "edges": 337,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 151,
+        "largest_component_size": 155,
         "relation_event_totals": {
-            "initiative": 344,
+            "initiative": 357,
             "research_group": 203,
-            "advisorship": 169
+            "advisorship": 174
         },
         "edge_relation_presence": {
-            "initiative": 191,
+            "initiative": 196,
             "research_group": 175,
-            "advisorship": 138
+            "advisorship": 142
         },
         "classification_distribution": {
-            "student": 139,
+            "student": 143,
             "researcher": 12
         },
         "top_people_by_weighted_degree": [
@@ -57,8 +57,8 @@
                 "id": 206,
                 "name": "Elvis Pantaleão Ferreira",
                 "classification": "researcher",
-                "weighted_degree": 168,
-                "degree": 61
+                "weighted_degree": 184,
+                "degree": 65
             },
             {
                 "id": 2319,
@@ -448,10 +448,62 @@
                 "was_staff": false,
                 "campus_name": "Santa Teresa",
                 "degree": 2,
-                "weighted_degree": 10,
+                "weighted_degree": 12,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 3647
+            },
+            {
+                "name": "Suzana Correia Castello",
+                "classification": "student",
+                "classification_confidence": "medium",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 3,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 7744
+            },
+            {
+                "name": "Maria Taís Barbosa dos Santos",
+                "classification": "student",
+                "classification_confidence": "medium",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 4,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 7745
+            },
+            {
+                "name": "Nathalya Cristina Oliveira da Silva",
+                "classification": "student",
+                "classification_confidence": "medium",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 3,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 7746
+            },
+            {
+                "name": "Guilherme da Silva Bastos",
+                "classification": "student",
+                "classification_confidence": "medium",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 2,
+                "weighted_degree": 6,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 7747
             },
             {
                 "name": "Renan Gon Ferreira",
@@ -590,8 +642,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Santa Teresa",
-                "degree": 61,
-                "weighted_degree": 168,
+                "degree": 65,
+                "weighted_degree": 184,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 206
@@ -675,19 +727,6 @@
                 "id": 13050
             },
             {
-                "name": "Julielza Betzel Baldotto",
-                "classification": "student",
-                "classification_confidence": "high",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": null,
-                "degree": 1,
-                "weighted_degree": 2,
-                "is_group_member": false,
-                "is_advisorship_neighbor": true,
-                "id": 13051
-            },
-            {
                 "name": "Natália Gramelisch Silvestre",
                 "classification": "student",
                 "classification_confidence": "medium",
@@ -699,6 +738,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 4859
+            },
+            {
+                "name": "Julielza Betzel Baldotto",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 13051
             },
             {
                 "name": "Decimara Nunes Capucho",
@@ -1994,8 +2046,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
-                "degree": 1,
-                "weighted_degree": 3,
+                "degree": 2,
+                "weighted_degree": 5,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 13275
@@ -2477,10 +2529,10 @@
                 "target": 3647
             },
             {
-                "weight": 7,
-                "initiative_count": 5,
+                "weight": 9,
+                "initiative_count": 6,
                 "research_group_count": 1,
-                "advisorship_count": 1,
+                "advisorship_count": 2,
                 "relation_types": [
                     "initiative",
                     "research_group",
@@ -2488,6 +2540,65 @@
                 ],
                 "source": 3647,
                 "target": 206
+            },
+            {
+                "weight": 3,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 7744,
+                "target": 206
+            },
+            {
+                "weight": 4,
+                "initiative_count": 3,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 7745,
+                "target": 206
+            },
+            {
+                "weight": 3,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 7746,
+                "target": 206
+            },
+            {
+                "weight": 4,
+                "initiative_count": 3,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 7747,
+                "target": 206
+            },
+            {
+                "weight": 2,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 7747,
+                "target": 13275
             },
             {
                 "weight": 4,

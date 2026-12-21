@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:02:00.535937+00:00",
+        "generated_at": "2026-12-21T14:57:54.465955+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Núcleo de Pesquisas Siderúrgicas",
                 "short_name": "NUPES",
                 "member_count": 28,
-                "expanded_node_count": 326,
-                "advisorship_neighbor_count": 298
+                "expanded_node_count": 327,
+                "advisorship_neighbor_count": 299
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,24 +26,24 @@
         }
     },
     "graph_stats": {
-        "nodes": 326,
-        "edges": 1737,
+        "nodes": 327,
+        "edges": 1738,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 326,
+        "largest_component_size": 327,
         "relation_event_totals": {
-            "initiative": 1376,
+            "initiative": 1377,
             "research_group": 1322,
-            "advisorship": 434
+            "advisorship": 435
         },
         "edge_relation_presence": {
-            "initiative": 615,
+            "initiative": 616,
             "research_group": 1288,
-            "advisorship": 360
+            "advisorship": 361
         },
         "classification_distribution": {
             "researcher": 32,
-            "student": 294
+            "student": 295
         },
         "top_people_by_weighted_degree": [
             {
@@ -99,8 +99,8 @@
                 "id": 514,
                 "name": "Dirceu Soares Júnior",
                 "classification": "researcher",
-                "weighted_degree": 80,
-                "degree": 36
+                "weighted_degree": 82,
+                "degree": 37
             },
             {
                 "id": 1775,
@@ -1266,8 +1266,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Serra",
-                "degree": 36,
-                "weighted_degree": 80,
+                "degree": 37,
+                "weighted_degree": 82,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 514
@@ -1691,7 +1691,7 @@
             {
                 "name": "Guilherme Prasser Zumerle",
                 "classification": "student",
-                "classification_confidence": "high",
+                "classification_confidence": "medium",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Vitória",
@@ -1778,6 +1778,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 12965
+            },
+            {
+                "name": "Hugo Nunes Rodrigues",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 12966
             },
             {
                 "name": "Elvis Candeias Silva",
@@ -15851,6 +15864,18 @@
                 ],
                 "source": 514,
                 "target": 7327
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 514,
+                "target": 12966
             },
             {
                 "weight": 2,

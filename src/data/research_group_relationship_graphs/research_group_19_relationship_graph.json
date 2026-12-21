@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:47.141154+00:00",
+        "generated_at": "2026-12-21T14:57:38.978229+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Biotecnologia e educação em meio ambiente, saúde e sustentabilidade",
                 "short_name": null,
                 "member_count": 12,
-                "expanded_node_count": 49,
-                "advisorship_neighbor_count": 37
+                "expanded_node_count": 50,
+                "advisorship_neighbor_count": 38
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,24 +26,24 @@
         }
     },
     "graph_stats": {
-        "nodes": 49,
-        "edges": 127,
+        "nodes": 50,
+        "edges": 128,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 49,
+        "largest_component_size": 50,
         "relation_event_totals": {
-            "initiative": 63,
+            "initiative": 64,
             "research_group": 90,
-            "advisorship": 38
+            "advisorship": 39
         },
         "edge_relation_presence": {
-            "initiative": 53,
+            "initiative": 54,
             "research_group": 80,
-            "advisorship": 38
+            "advisorship": 39
         },
         "classification_distribution": {
             "student": 41,
-            "researcher": 8
+            "researcher": 9
         },
         "top_people_by_weighted_degree": [
             {
@@ -89,15 +89,15 @@
                 "degree": 12
             },
             {
-                "id": 1455,
-                "name": "Eduardo Helbertt Silva Plantickow",
-                "classification": "student",
-                "weighted_degree": 11,
-                "degree": 11
-            },
-            {
                 "id": 1456,
                 "name": "Rafael Lopes de Vasconcellos",
+                "classification": "student",
+                "weighted_degree": 13,
+                "degree": 12
+            },
+            {
+                "id": 1455,
+                "name": "Eduardo Helbertt Silva Plantickow",
                 "classification": "student",
                 "weighted_degree": 11,
                 "degree": 11
@@ -300,12 +300,12 @@
             {
                 "name": "Rafael Lopes de Vasconcellos",
                 "classification": "student",
-                "classification_confidence": "medium",
+                "classification_confidence": "high",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Vitória",
-                "degree": 11,
-                "weighted_degree": 11,
+                "degree": 12,
+                "weighted_degree": 13,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 1456
@@ -673,6 +673,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 16727
+            },
+            {
+                "name": "Reginaldo Barbosa Nunes",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Vitória",
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 602
             },
             {
                 "name": "Allan Schroefer Gomes de Carvalho",
@@ -1678,6 +1691,18 @@
                 ],
                 "source": 1455,
                 "target": 1462
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 1456,
+                "target": 602
             },
             {
                 "weight": 1,

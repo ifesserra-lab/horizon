@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:56.119207+00:00",
+        "generated_at": "2026-12-21T14:57:49.335085+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Grupo interdisciplinar de pesquisas em educação, agropecuária e administração",
                 "short_name": "GIEAA",
                 "member_count": 85,
-                "expanded_node_count": 101,
-                "advisorship_neighbor_count": 16
+                "expanded_node_count": 103,
+                "advisorship_neighbor_count": 18
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 101,
-        "edges": 3589,
+        "nodes": 103,
+        "edges": 3592,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 101,
+        "largest_component_size": 103,
         "relation_event_totals": {
-            "initiative": 30,
-            "research_group": 3583,
-            "advisorship": 19
+            "initiative": 41,
+            "research_group": 3584,
+            "advisorship": 21
         },
         "edge_relation_presence": {
-            "initiative": 20,
-            "research_group": 3572,
-            "advisorship": 16
+            "initiative": 23,
+            "research_group": 3573,
+            "advisorship": 18
         },
         "classification_distribution": {
-            "researcher": 82,
+            "researcher": 84,
             "student": 19
         },
         "top_people_by_weighted_degree": [
@@ -110,6 +110,13 @@
                 "degree": 86
             },
             {
+                "id": 2276,
+                "name": "Jamil da Silva",
+                "classification": "researcher",
+                "weighted_degree": 86,
+                "degree": 85
+            },
+            {
                 "id": 2516,
                 "name": "Gabriel Pinto Guimarães",
                 "classification": "researcher",
@@ -122,6 +129,13 @@
                 "classification": "researcher",
                 "weighted_degree": 86,
                 "degree": 84
+            },
+            {
+                "id": 4639,
+                "name": "Joselita Pancine Vigna",
+                "classification": "researcher",
+                "weighted_degree": 86,
+                "degree": 85
             },
             {
                 "id": 4656,
@@ -170,20 +184,6 @@
                 "name": "Bianca da Silva Ferreira",
                 "classification": "researcher",
                 "weighted_degree": 85,
-                "degree": 84
-            },
-            {
-                "id": 4689,
-                "name": "Vinícius Novo Gama",
-                "classification": "researcher",
-                "weighted_degree": 85,
-                "degree": 84
-            },
-            {
-                "id": 290,
-                "name": "Alexandre Fraga De Araújo",
-                "classification": "researcher",
-                "weighted_degree": 84,
                 "degree": 84
             }
         ]
@@ -353,11 +353,11 @@
                 "name": "Joselita Pancine Vigna",
                 "classification": "researcher",
                 "classification_confidence": "high",
-                "was_student": false,
+                "was_student": true,
                 "was_staff": true,
                 "campus_name": "Barra de São Francisco",
-                "degree": 84,
-                "weighted_degree": 84,
+                "degree": 85,
+                "weighted_degree": 86,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 4639
@@ -1071,8 +1071,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 2,
-                "weighted_degree": 3,
+                "degree": 3,
+                "weighted_degree": 13,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 120
@@ -1089,6 +1089,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 166
+            },
+            {
+                "name": "Leonardo Matiazzi Corrêa",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Centro-Serrano",
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 2217
             },
             {
                 "name": "Marcos Paulo Kohler Caldas",
@@ -1172,11 +1185,11 @@
                 "name": "Jamil da Silva",
                 "classification": "researcher",
                 "classification_confidence": "high",
-                "was_student": false,
+                "was_student": true,
                 "was_staff": true,
                 "campus_name": "Barra de São Francisco",
-                "degree": 84,
-                "weighted_degree": 84,
+                "degree": 85,
+                "weighted_degree": 86,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 2276
@@ -1427,6 +1440,19 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 3522
+            },
+            {
+                "name": "Gustavo Soares De Souza",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Alegre",
+                "degree": 2,
+                "weighted_degree": 12,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 453
             },
             {
                 "name": "Marling Rodrigues Gava Alvarenga",
@@ -11869,6 +11895,18 @@
                 ],
                 "source": 4638,
                 "target": 4693
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 4639,
+                "target": 2217
             },
             {
                 "weight": 1,
@@ -39080,6 +39118,18 @@
                 "target": 291
             },
             {
+                "weight": 10,
+                "initiative_count": 9,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 120,
+                "target": 453
+            },
+            {
                 "weight": 2,
                 "initiative_count": 1,
                 "research_group_count": 0,
@@ -39839,6 +39889,18 @@
                 ],
                 "source": 205,
                 "target": 4665
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 2276,
+                "target": 453
             },
             {
                 "weight": 1,

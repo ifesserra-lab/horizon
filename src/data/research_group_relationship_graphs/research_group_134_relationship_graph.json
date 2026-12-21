@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:52.746214+00:00",
+        "generated_at": "2026-12-21T14:57:45.580421+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Grupo de Estudos em Modelagem Ambiental e Sustentabilidade",
                 "short_name": "GEMA",
                 "member_count": 42,
-                "expanded_node_count": 83,
-                "advisorship_neighbor_count": 41
+                "expanded_node_count": 84,
+                "advisorship_neighbor_count": 42
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,24 +26,24 @@
         }
     },
     "graph_stats": {
-        "nodes": 83,
-        "edges": 925,
+        "nodes": 84,
+        "edges": 927,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 83,
+        "largest_component_size": 84,
         "relation_event_totals": {
-            "initiative": 75,
-            "research_group": 896,
-            "advisorship": 48
+            "initiative": 76,
+            "research_group": 897,
+            "advisorship": 49
         },
         "edge_relation_presence": {
-            "initiative": 53,
-            "research_group": 876,
-            "advisorship": 43
+            "initiative": 54,
+            "research_group": 877,
+            "advisorship": 44
         },
         "classification_distribution": {
             "student": 64,
-            "researcher": 19
+            "researcher": 20
         },
         "top_people_by_weighted_degree": [
             {
@@ -145,10 +145,24 @@
                 "degree": 42
             },
             {
+                "id": 3591,
+                "name": "Paula Storani",
+                "classification": "student",
+                "weighted_degree": 43,
+                "degree": 42
+            },
+            {
                 "id": 3593,
                 "name": "Rafaela Recla Cometti",
                 "classification": "student",
                 "weighted_degree": 43,
+                "degree": 42
+            },
+            {
+                "id": 3566,
+                "name": "Raquel Machado Borges",
+                "classification": "researcher",
+                "weighted_degree": 42,
                 "degree": 42
             },
             {
@@ -170,20 +184,6 @@
                 "name": "Marcela Lopes Barros de Oliveira",
                 "classification": "student",
                 "weighted_degree": 42,
-                "degree": 41
-            },
-            {
-                "id": 3062,
-                "name": "Adriana de Oliveira Pereira dos Reis",
-                "classification": "researcher",
-                "weighted_degree": 41,
-                "degree": 41
-            },
-            {
-                "id": 3563,
-                "name": "Deisy Pereira Paulo",
-                "classification": "researcher",
-                "weighted_degree": 41,
                 "degree": 41
             }
         ]
@@ -300,12 +300,12 @@
             {
                 "name": "Paula Storani",
                 "classification": "student",
-                "classification_confidence": "medium",
+                "classification_confidence": "high",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Vitória",
-                "degree": 41,
-                "weighted_degree": 41,
+                "degree": 42,
+                "weighted_degree": 43,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 3591
@@ -818,19 +818,6 @@
                 "id": 15726
             },
             {
-                "name": "Filipe Tesch",
-                "classification": "student",
-                "classification_confidence": "high",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": null,
-                "degree": 2,
-                "weighted_degree": 5,
-                "is_group_member": false,
-                "is_advisorship_neighbor": true,
-                "id": 15727
-            },
-            {
                 "name": "Fernanda Magri de Carvalho",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -842,6 +829,19 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 1385
+            },
+            {
+                "name": "Filipe Tesch",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 2,
+                "weighted_degree": 5,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 15727
             },
             {
                 "name": "Rafaeli Alves Brune",
@@ -987,6 +987,19 @@
                 "id": 1461
             },
             {
+                "name": "Rodrigo Varejão Andreão",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Vitória",
+                "degree": 2,
+                "weighted_degree": 3,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 456
+            },
+            {
                 "name": "Aurélio Azevedo Barreto Neto",
                 "classification": "researcher",
                 "classification_confidence": "high",
@@ -1045,8 +1058,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Vitória",
-                "degree": 41,
-                "weighted_degree": 41,
+                "degree": 42,
+                "weighted_degree": 42,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 3566
@@ -4620,6 +4633,18 @@
                 ],
                 "source": 1543,
                 "target": 6366
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 3591,
+                "target": 456
             },
             {
                 "weight": 1,
@@ -8954,6 +8979,17 @@
                 ],
                 "source": 1461,
                 "target": 3583
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 456,
+                "target": 3566
             },
             {
                 "weight": 1,

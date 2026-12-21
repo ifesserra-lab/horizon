@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:53.400687+00:00",
+        "generated_at": "2026-12-21T14:57:46.337356+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Grupo de Investigação e Aplicação em Ciências Naturais e Tecnológicas",
                 "short_name": "GIACNTEC",
                 "member_count": 41,
-                "expanded_node_count": 128,
-                "advisorship_neighbor_count": 87
+                "expanded_node_count": 129,
+                "advisorship_neighbor_count": 88
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,24 +26,24 @@
         }
     },
     "graph_stats": {
-        "nodes": 128,
-        "edges": 926,
+        "nodes": 129,
+        "edges": 927,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 128,
+        "largest_component_size": 129,
         "relation_event_totals": {
-            "initiative": 257,
+            "initiative": 258,
             "research_group": 842,
-            "advisorship": 91
+            "advisorship": 92
         },
         "edge_relation_presence": {
-            "initiative": 187,
+            "initiative": 188,
             "research_group": 821,
-            "advisorship": 91
+            "advisorship": 92
         },
         "classification_distribution": {
             "student": 102,
-            "researcher": 26
+            "researcher": 27
         },
         "top_people_by_weighted_degree": [
             {
@@ -99,8 +99,8 @@
                 "id": 3750,
                 "name": "Lucas Sousa Carvalho Martins",
                 "classification": "researcher",
-                "weighted_degree": 66,
-                "degree": 40
+                "weighted_degree": 68,
+                "degree": 41
             },
             {
                 "id": 3745,
@@ -964,11 +964,11 @@
                 "name": "Lucas Sousa Carvalho Martins",
                 "classification": "researcher",
                 "classification_confidence": "high",
-                "was_student": false,
+                "was_student": true,
                 "was_staff": true,
                 "campus_name": "Linhares",
-                "degree": 40,
-                "weighted_degree": 66,
+                "degree": 41,
+                "weighted_degree": 68,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 3750
@@ -1674,6 +1674,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 12101
+            },
+            {
+                "name": "Geovane de Araujo Ceolin",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 20318
             },
             {
                 "name": "Yasmin dos Santos do Nascimento",
@@ -6499,6 +6512,18 @@
                 ],
                 "source": 3750,
                 "target": 3751
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 3750,
+                "target": 20318
             },
             {
                 "weight": 1,

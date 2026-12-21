@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:46.253092+00:00",
+        "generated_at": "2026-12-21T14:57:37.861137+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Divulgação e Popularizaçao da Ciência",
                 "short_name": "DIVIPOP",
                 "member_count": 75,
-                "expanded_node_count": 162,
-                "advisorship_neighbor_count": 87
+                "expanded_node_count": 163,
+                "advisorship_neighbor_count": 88
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 162,
-        "edges": 2902,
+        "nodes": 163,
+        "edges": 2903,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 162,
+        "largest_component_size": 163,
         "relation_event_totals": {
-            "initiative": 157,
+            "initiative": 159,
             "research_group": 2806,
-            "advisorship": 96
+            "advisorship": 98
         },
         "edge_relation_presence": {
-            "initiative": 128,
+            "initiative": 129,
             "research_group": 2782,
-            "advisorship": 87
+            "advisorship": 88
         },
         "classification_distribution": {
-            "researcher": 26,
+            "researcher": 27,
             "student": 136
         },
         "top_people_by_weighted_degree": [
@@ -80,6 +80,13 @@
                 "classification": "researcher",
                 "weighted_degree": 79,
                 "degree": 74
+            },
+            {
+                "id": 1052,
+                "name": "Jéssica Tavares de Lima",
+                "classification": "student",
+                "weighted_degree": 79,
+                "degree": 75
             },
             {
                 "id": 1030,
@@ -155,13 +162,6 @@
                 "id": 1033,
                 "name": "Michele Pires Carvalho",
                 "classification": "researcher",
-                "weighted_degree": 75,
-                "degree": 74
-            },
-            {
-                "id": 1052,
-                "name": "Jéssica Tavares de Lima",
-                "classification": "student",
                 "weighted_degree": 75,
                 "degree": 74
             },
@@ -521,12 +521,12 @@
             {
                 "name": "Jéssica Tavares de Lima",
                 "classification": "student",
-                "classification_confidence": "medium",
+                "classification_confidence": "high",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Cachoeiro de Itapemirim",
-                "degree": 74,
-                "weighted_degree": 75,
+                "degree": 75,
+                "weighted_degree": 79,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 1052
@@ -2129,6 +2129,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 15886
+            },
+            {
+                "name": "Lucas Poubel Timm do Carmo",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Cachoeiro de Itapemirim",
+                "degree": 1,
+                "weighted_degree": 4,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 4922
             },
             {
                 "name": "Mylena Alves Amaral dos Santos",
@@ -18813,6 +18826,18 @@
                 ],
                 "source": 1051,
                 "target": 20236
+            },
+            {
+                "weight": 4,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 2,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 1052,
+                "target": 4922
             },
             {
                 "weight": 1,

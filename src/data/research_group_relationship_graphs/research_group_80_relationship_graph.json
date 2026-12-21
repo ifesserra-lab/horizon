@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:01:50.157001+00:00",
+        "generated_at": "2026-12-21T14:57:42.573409+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Geotecnia e Lavra",
                 "short_name": null,
                 "member_count": 13,
-                "expanded_node_count": 19,
-                "advisorship_neighbor_count": 6
+                "expanded_node_count": 20,
+                "advisorship_neighbor_count": 7
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 19,
-        "edges": 87,
+        "nodes": 20,
+        "edges": 91,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 19,
+        "largest_component_size": 20,
         "relation_event_totals": {
-            "initiative": 11,
-            "research_group": 87,
-            "advisorship": 7
+            "initiative": 14,
+            "research_group": 90,
+            "advisorship": 9
         },
         "edge_relation_presence": {
-            "initiative": 8,
-            "research_group": 82,
-            "advisorship": 7
+            "initiative": 10,
+            "research_group": 85,
+            "advisorship": 8
         },
         "classification_distribution": {
-            "researcher": 11,
+            "researcher": 12,
             "student": 8
         },
         "top_people_by_weighted_degree": [
@@ -54,25 +54,32 @@
                 "degree": 17
             },
             {
+                "id": 1052,
+                "name": "Jéssica Tavares de Lima",
+                "classification": "student",
+                "weighted_degree": 17,
+                "degree": 13
+            },
+            {
                 "id": 2574,
                 "name": "Gleicon Roberto de Sousa Maior",
                 "classification": "researcher",
-                "weighted_degree": 16,
-                "degree": 13
+                "weighted_degree": 17,
+                "degree": 14
             },
             {
                 "id": 2572,
                 "name": "Daniel Vale",
                 "classification": "researcher",
-                "weighted_degree": 15,
-                "degree": 12
+                "weighted_degree": 16,
+                "degree": 13
             },
             {
                 "id": 2575,
                 "name": "Juliano Tessinari Zagôto",
                 "classification": "researcher",
-                "weighted_degree": 14,
-                "degree": 12
+                "weighted_degree": 16,
+                "degree": 13
             },
             {
                 "id": 2579,
@@ -80,13 +87,6 @@
                 "classification": "student",
                 "weighted_degree": 14,
                 "degree": 13
-            },
-            {
-                "id": 1052,
-                "name": "Jéssica Tavares de Lima",
-                "classification": "student",
-                "weighted_degree": 13,
-                "degree": 12
             },
             {
                 "id": 1060,
@@ -143,6 +143,13 @@
                 "classification": "student",
                 "weighted_degree": 9,
                 "degree": 3
+            },
+            {
+                "id": 4922,
+                "name": "Lucas Poubel Timm do Carmo",
+                "classification": "researcher",
+                "weighted_degree": 8,
+                "degree": 4
             },
             {
                 "id": 1816,
@@ -206,8 +213,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Cachoeiro de Itapemirim",
-                "degree": 12,
-                "weighted_degree": 15,
+                "degree": 13,
+                "weighted_degree": 16,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 2572
@@ -232,8 +239,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Cachoeiro de Itapemirim",
-                "degree": 13,
-                "weighted_degree": 16,
+                "degree": 14,
+                "weighted_degree": 17,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 2574
@@ -245,8 +252,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Cachoeiro de Itapemirim",
-                "degree": 12,
-                "weighted_degree": 14,
+                "degree": 13,
+                "weighted_degree": 16,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 2575
@@ -332,12 +339,12 @@
             {
                 "name": "Jéssica Tavares de Lima",
                 "classification": "student",
-                "classification_confidence": "medium",
+                "classification_confidence": "high",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Cachoeiro de Itapemirim",
-                "degree": 12,
-                "weighted_degree": 13,
+                "degree": 13,
+                "weighted_degree": 17,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 1052
@@ -380,6 +387,19 @@
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 47
+            },
+            {
+                "name": "Lucas Poubel Timm do Carmo",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Cachoeiro de Itapemirim",
+                "degree": 4,
+                "weighted_degree": 8,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 4922
             },
             {
                 "name": "Guilherme Rainho Melhorim",
@@ -590,6 +610,17 @@
                 ],
                 "source": 2572,
                 "target": 2579
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2572,
+                "target": 4922
             },
             {
                 "weight": 1,
@@ -833,6 +864,29 @@
                 ],
                 "source": 2574,
                 "target": 2579
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2574,
+                "target": 4922
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 2575,
+                "target": 4922
             },
             {
                 "weight": 1,
@@ -1256,6 +1310,18 @@
                 ],
                 "source": 1818,
                 "target": 47
+            },
+            {
+                "weight": 4,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 2,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 1052,
+                "target": 4922
             },
             {
                 "weight": 2,

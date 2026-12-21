@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T08:02:04.034539+00:00",
+        "generated_at": "2026-12-21T14:57:58.387537+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Tecnologias Computacionais, Inteligência Artificial e Inovação",
                 "short_name": "TECIA",
                 "member_count": 3,
-                "expanded_node_count": 57,
-                "advisorship_neighbor_count": 54
+                "expanded_node_count": 58,
+                "advisorship_neighbor_count": 55
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,24 +26,24 @@
         }
     },
     "graph_stats": {
-        "nodes": 57,
-        "edges": 60,
+        "nodes": 58,
+        "edges": 63,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 57,
+        "largest_component_size": 58,
         "relation_event_totals": {
-            "initiative": 56,
-            "research_group": 9,
-            "advisorship": 54
+            "initiative": 58,
+            "research_group": 11,
+            "advisorship": 55
         },
         "edge_relation_presence": {
-            "initiative": 55,
-            "research_group": 8,
-            "advisorship": 54
+            "initiative": 57,
+            "research_group": 10,
+            "advisorship": 55
         },
         "classification_distribution": {
             "student": 50,
-            "researcher": 7
+            "researcher": 8
         },
         "top_people_by_weighted_degree": [
             {
@@ -57,14 +57,21 @@
                 "id": 802,
                 "name": "Matheus Oliveira Jagi",
                 "classification": "researcher",
-                "weighted_degree": 9,
-                "degree": 4
+                "weighted_degree": 11,
+                "degree": 5
             },
             {
                 "id": 320,
                 "name": "Bruno Cardoso Coutinho",
                 "classification": "researcher",
-                "weighted_degree": 7,
+                "weighted_degree": 9,
+                "degree": 4
+            },
+            {
+                "id": 326,
+                "name": "Victorio Albani De Carvalho",
+                "classification": "researcher",
+                "weighted_degree": 5,
                 "degree": 3
             },
             {
@@ -78,8 +85,8 @@
                 "id": 2810,
                 "name": "Luiz Fernando Reinoso",
                 "classification": "researcher",
-                "weighted_degree": 4,
-                "degree": 3
+                "weighted_degree": 5,
+                "degree": 4
             },
             {
                 "id": 2014,
@@ -175,13 +182,6 @@
             {
                 "id": 15473,
                 "name": "Thiago Redighieri",
-                "classification": "student",
-                "weighted_degree": 2,
-                "degree": 1
-            },
-            {
-                "id": 15474,
-                "name": "Gean Bruno Taufner",
                 "classification": "student",
                 "weighted_degree": 2,
                 "degree": 1
@@ -525,8 +525,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Santa Teresa",
-                "degree": 4,
-                "weighted_degree": 9,
+                "degree": 5,
+                "weighted_degree": 11,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 802
@@ -551,8 +551,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Serra",
-                "degree": 3,
-                "weighted_degree": 7,
+                "degree": 4,
+                "weighted_degree": 9,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 320
@@ -569,6 +569,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 15481
+            },
+            {
+                "name": "Victorio Albani De Carvalho",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": true,
+                "campus_name": "Colatina",
+                "degree": 3,
+                "weighted_degree": 5,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 326
             },
             {
                 "name": "José Carlos Coutinho de Oliveira",
@@ -863,8 +876,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Santa Teresa",
-                "degree": 3,
-                "weighted_degree": 4,
+                "degree": 4,
+                "weighted_degree": 5,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 2810
@@ -1274,6 +1287,18 @@
                 "target": 589
             },
             {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 802,
+                "target": 326
+            },
+            {
                 "weight": 1,
                 "initiative_count": 0,
                 "research_group_count": 1,
@@ -1317,6 +1342,18 @@
                     "research_group"
                 ],
                 "source": 320,
+                "target": 326
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 320,
                 "target": 589
             },
             {
@@ -1341,6 +1378,17 @@
                 ],
                 "source": 15481,
                 "target": 2809
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 326,
+                "target": 2810
             },
             {
                 "weight": 2,
