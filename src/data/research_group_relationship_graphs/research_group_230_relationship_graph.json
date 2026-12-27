@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-21T14:57:50.593591+00:00",
+        "generated_at": "2026-12-26T13:11:36.294358+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -34,12 +34,12 @@
         "relation_event_totals": {
             "initiative": 1604,
             "research_group": 2381,
-            "advisorship": 636
+            "advisorship": 637
         },
         "edge_relation_presence": {
             "initiative": 1085,
             "research_group": 2346,
-            "advisorship": 546
+            "advisorship": 547
         },
         "classification_distribution": {
             "student": 489,
@@ -134,7 +134,7 @@
                 "id": 385,
                 "name": "Karin Satie Komati",
                 "classification": "researcher",
-                "weighted_degree": 128,
+                "weighted_degree": 129,
                 "degree": 41
             },
             {
@@ -695,7 +695,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 41,
-                "weighted_degree": 128,
+                "weighted_degree": 129,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 385
@@ -1795,7 +1795,7 @@
             {
                 "name": "Samiya Harumi Komati Andrade",
                 "classification": "student",
-                "classification_confidence": "high",
+                "classification_confidence": "medium",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
@@ -6805,7 +6805,7 @@
                 "was_staff": false,
                 "campus_name": "Serra",
                 "degree": 14,
-                "weighted_degree": 17,
+                "weighted_degree": 18,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 5963
@@ -11361,13 +11361,14 @@
                 "target": 849
             },
             {
-                "weight": 3,
+                "weight": 4,
                 "initiative_count": 2,
                 "research_group_count": 1,
-                "advisorship_count": 0,
+                "advisorship_count": 1,
                 "relation_types": [
                     "initiative",
-                    "research_group"
+                    "research_group",
+                    "advisorship"
                 ],
                 "source": 385,
                 "target": 5963

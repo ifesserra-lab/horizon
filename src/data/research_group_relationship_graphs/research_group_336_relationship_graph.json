@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-21T14:57:57.202481+00:00",
+        "generated_at": "2026-12-26T13:11:42.752486+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -27,17 +27,17 @@
     },
     "graph_stats": {
         "nodes": 181,
-        "edges": 1983,
+        "edges": 1984,
         "isolated_nodes": 0,
         "connected_components": 1,
         "largest_component_size": 181,
         "relation_event_totals": {
-            "initiative": 322,
+            "initiative": 325,
             "research_group": 1931,
             "advisorship": 195
         },
         "edge_relation_presence": {
-            "initiative": 195,
+            "initiative": 196,
             "research_group": 1858,
             "advisorship": 159
         },
@@ -64,8 +64,8 @@
                 "id": 457,
                 "name": "Mariana Rampinelli Fernandes",
                 "classification": "researcher",
-                "weighted_degree": 104,
-                "degree": 80
+                "weighted_degree": 107,
+                "degree": 81
             },
             {
                 "id": 2605,
@@ -82,18 +82,18 @@
                 "degree": 79
             },
             {
+                "id": 148,
+                "name": "Gabriel Tozatto Zago",
+                "classification": "researcher",
+                "weighted_degree": 91,
+                "degree": 47
+            },
+            {
                 "id": 3533,
                 "name": "Renato Benezath Cabelino Ribeiro",
                 "classification": "researcher",
                 "weighted_degree": 90,
                 "degree": 77
-            },
-            {
-                "id": 148,
-                "name": "Gabriel Tozatto Zago",
-                "classification": "researcher",
-                "weighted_degree": 89,
-                "degree": 47
             },
             {
                 "id": 15,
@@ -656,7 +656,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 47,
-                "weighted_degree": 89,
+                "weighted_degree": 91,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 148
@@ -1266,8 +1266,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
-                "degree": 3,
-                "weighted_degree": 23,
+                "degree": 4,
+                "weighted_degree": 24,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 8516
@@ -1942,8 +1942,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Vitória",
-                "degree": 80,
-                "weighted_degree": 104,
+                "degree": 81,
+                "weighted_degree": 107,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 457
@@ -11999,6 +11999,18 @@
                 "target": 7163
             },
             {
+                "weight": 4,
+                "initiative_count": 3,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 148,
+                "target": 457
+            },
+            {
                 "weight": 7,
                 "initiative_count": 7,
                 "research_group_count": 0,
@@ -12008,18 +12020,6 @@
                 ],
                 "source": 148,
                 "target": 8516
-            },
-            {
-                "weight": 2,
-                "initiative_count": 1,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "initiative",
-                    "research_group"
-                ],
-                "source": 148,
-                "target": 457
             },
             {
                 "weight": 24,
@@ -21442,6 +21442,17 @@
                 ],
                 "source": 8515,
                 "target": 456
+            },
+            {
+                "weight": 1,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 8516,
+                "target": 457
             },
             {
                 "weight": 15,

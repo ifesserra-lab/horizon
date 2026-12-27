@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-21T14:57:45.643456+00:00",
+        "generated_at": "2026-12-26T13:11:31.392471+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -27,19 +27,19 @@
     },
     "graph_stats": {
         "nodes": 345,
-        "edges": 1775,
+        "edges": 1776,
         "isolated_nodes": 0,
         "connected_components": 1,
         "largest_component_size": 345,
         "relation_event_totals": {
-            "initiative": 1221,
+            "initiative": 1225,
             "research_group": 1336,
-            "advisorship": 476
+            "advisorship": 477
         },
         "edge_relation_presence": {
-            "initiative": 696,
+            "initiative": 698,
             "research_group": 1289,
-            "advisorship": 363
+            "advisorship": 364
         },
         "classification_distribution": {
             "student": 321,
@@ -92,8 +92,8 @@
                 "id": 442,
                 "name": "Marlon Carlos Franca",
                 "classification": "researcher",
-                "weighted_degree": 93,
-                "degree": 41
+                "weighted_degree": 97,
+                "degree": 42
             },
             {
                 "id": 2974,
@@ -1266,8 +1266,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Piúma",
-                "degree": 41,
-                "weighted_degree": 93,
+                "degree": 42,
+                "weighted_degree": 97,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 442
@@ -1410,7 +1410,7 @@
                 "was_staff": true,
                 "campus_name": "Piúma",
                 "degree": 13,
-                "weighted_degree": 20,
+                "weighted_degree": 22,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 6873
@@ -2333,7 +2333,7 @@
                 "was_staff": true,
                 "campus_name": "Piúma",
                 "degree": 32,
-                "weighted_degree": 55,
+                "weighted_degree": 57,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 3598
@@ -4555,8 +4555,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Piúma",
-                "degree": 39,
-                "weighted_degree": 43,
+                "degree": 40,
+                "weighted_degree": 45,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 1970
@@ -11925,8 +11925,8 @@
                 "target": 9837
             },
             {
-                "weight": 5,
-                "initiative_count": 4,
+                "weight": 6,
+                "initiative_count": 5,
                 "research_group_count": 1,
                 "advisorship_count": 0,
                 "relation_types": [
@@ -11959,8 +11959,8 @@
                 "target": 1937
             },
             {
-                "weight": 2,
-                "initiative_count": 1,
+                "weight": 3,
+                "initiative_count": 2,
                 "research_group_count": 1,
                 "advisorship_count": 0,
                 "relation_types": [
@@ -12175,6 +12175,18 @@
                 ],
                 "source": 442,
                 "target": 13833
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 442,
+                "target": 1970
             },
             {
                 "weight": 1,
@@ -12472,6 +12484,18 @@
                 "target": 11751
             },
             {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 6873,
+                "target": 3598
+            },
+            {
                 "weight": 1,
                 "initiative_count": 0,
                 "research_group_count": 1,
@@ -12503,17 +12527,6 @@
                 ],
                 "source": 6873,
                 "target": 3597
-            },
-            {
-                "weight": 1,
-                "initiative_count": 0,
-                "research_group_count": 1,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 6873,
-                "target": 3598
             },
             {
                 "weight": 1,

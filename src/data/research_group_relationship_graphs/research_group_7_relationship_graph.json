@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-21T14:57:38.291151+00:00",
+        "generated_at": "2026-12-26T13:11:24.439439+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -27,17 +27,17 @@
     },
     "graph_stats": {
         "nodes": 41,
-        "edges": 76,
+        "edges": 79,
         "isolated_nodes": 0,
         "connected_components": 1,
         "largest_component_size": 41,
         "relation_event_totals": {
-            "initiative": 62,
+            "initiative": 68,
             "research_group": 47,
             "advisorship": 40
         },
         "edge_relation_presence": {
-            "initiative": 46,
+            "initiative": 49,
             "research_group": 38,
             "advisorship": 35
         },
@@ -68,6 +68,13 @@
                 "degree": 12
             },
             {
+                "id": 3859,
+                "name": "Fernando Honorato Vieira Lima",
+                "classification": "student",
+                "weighted_degree": 12,
+                "degree": 8
+            },
+            {
                 "id": 12,
                 "name": "Telma Machado De Oliveira Peluzio",
                 "classification": "researcher",
@@ -93,13 +100,6 @@
                 "name": "Ryan Henriques Torres",
                 "classification": "student",
                 "weighted_degree": 9,
-                "degree": 6
-            },
-            {
-                "id": 3859,
-                "name": "Fernando Honorato Vieira Lima",
-                "classification": "student",
-                "weighted_degree": 8,
                 "degree": 6
             },
             {
@@ -152,6 +152,20 @@
                 "degree": 4
             },
             {
+                "id": 14948,
+                "name": "Maria Vitória Lacerda Gomes",
+                "classification": "student",
+                "weighted_degree": 6,
+                "degree": 3
+            },
+            {
+                "id": 14949,
+                "name": "Eduardo Oliveira Silva",
+                "classification": "student",
+                "weighted_degree": 6,
+                "degree": 3
+            },
+            {
                 "id": 9188,
                 "name": "Adelaide Rodrigues de Moura",
                 "classification": "student",
@@ -171,20 +185,6 @@
                 "classification": "student",
                 "weighted_degree": 5,
                 "degree": 3
-            },
-            {
-                "id": 2566,
-                "name": "Arnaldo Carlos Viana Moreira",
-                "classification": "student",
-                "weighted_degree": 4,
-                "degree": 2
-            },
-            {
-                "id": 14008,
-                "name": "Geraldo Soprani Júnior",
-                "classification": "student",
-                "weighted_degree": 4,
-                "degree": 1
             }
         ]
     },
@@ -326,12 +326,12 @@
             {
                 "name": "Fernando Honorato Vieira Lima",
                 "classification": "student",
-                "classification_confidence": "high",
+                "classification_confidence": "medium",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 6,
-                "weighted_degree": 8,
+                "degree": 8,
+                "weighted_degree": 12,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 3859
@@ -625,12 +625,12 @@
             {
                 "name": "Maria Vitória Lacerda Gomes",
                 "classification": "student",
-                "classification_confidence": "high",
+                "classification_confidence": "medium",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
-                "degree": 1,
-                "weighted_degree": 2,
+                "degree": 3,
+                "weighted_degree": 6,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 14948
@@ -677,12 +677,12 @@
             {
                 "name": "Eduardo Oliveira Silva",
                 "classification": "student",
-                "classification_confidence": "high",
+                "classification_confidence": "medium",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
-                "degree": 1,
-                "weighted_degree": 2,
+                "degree": 3,
+                "weighted_degree": 6,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 14949
@@ -1476,6 +1476,28 @@
                 "target": 3864
             },
             {
+                "weight": 2,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 3859,
+                "target": 14948
+            },
+            {
+                "weight": 2,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 3859,
+                "target": 14949
+            },
+            {
                 "weight": 1,
                 "initiative_count": 0,
                 "research_group_count": 1,
@@ -1562,6 +1584,17 @@
                 ],
                 "source": 9189,
                 "target": 9190
+            },
+            {
+                "weight": 2,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 14948,
+                "target": 14949
             },
             {
                 "weight": 1,

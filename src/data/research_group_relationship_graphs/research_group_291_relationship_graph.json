@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-21T14:57:54.541143+00:00",
+        "generated_at": "2026-12-26T13:11:40.081058+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Núcleo de Tecnologias Agropecuária Capixaba",
                 "short_name": "NUTAC",
                 "member_count": 37,
-                "expanded_node_count": 163,
-                "advisorship_neighbor_count": 126
+                "expanded_node_count": 164,
+                "advisorship_neighbor_count": 127
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,39 +26,46 @@
         }
     },
     "graph_stats": {
-        "nodes": 163,
-        "edges": 2024,
+        "nodes": 164,
+        "edges": 2078,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 163,
+        "largest_component_size": 164,
         "relation_event_totals": {
-            "initiative": 624,
-            "research_group": 1853,
-            "advisorship": 212
+            "initiative": 647,
+            "research_group": 1903,
+            "advisorship": 213
         },
         "edge_relation_presence": {
-            "initiative": 303,
-            "research_group": 1833,
-            "advisorship": 144
+            "initiative": 317,
+            "research_group": 1882,
+            "advisorship": 145
         },
         "classification_distribution": {
             "student": 129,
-            "researcher": 34
+            "researcher": 35
         },
         "top_people_by_weighted_degree": [
             {
                 "id": 120,
                 "name": "Sávio Da Silva Berilli",
                 "classification": "researcher",
-                "weighted_degree": 577,
-                "degree": 157
+                "weighted_degree": 585,
+                "degree": 158
             },
             {
                 "id": 400,
                 "name": "Waylson Zancanella Quartezani",
                 "classification": "researcher",
-                "weighted_degree": 121,
-                "degree": 89
+                "weighted_degree": 122,
+                "degree": 90
+            },
+            {
+                "id": 278,
+                "name": "Otacílio José Passos Rangel",
+                "classification": "researcher",
+                "weighted_degree": 94,
+                "degree": 57
             },
             {
                 "id": 452,
@@ -68,46 +75,46 @@
                 "degree": 29
             },
             {
-                "id": 278,
-                "name": "Otacílio José Passos Rangel",
-                "classification": "researcher",
-                "weighted_degree": 92,
-                "degree": 56
-            },
-            {
                 "id": 2687,
                 "name": "Marta Cristina Teixeira Leite",
                 "classification": "researcher",
-                "weighted_degree": 81,
-                "degree": 52
-            },
-            {
-                "id": 2704,
-                "name": "Jéssica Rembinski",
-                "classification": "student",
-                "weighted_degree": 77,
-                "degree": 52
+                "weighted_degree": 82,
+                "degree": 53
             },
             {
                 "id": 2722,
                 "name": "Murilo Paulino Agrizzi",
                 "classification": "student",
-                "weighted_degree": 76,
-                "degree": 52
+                "weighted_degree": 79,
+                "degree": 53
+            },
+            {
+                "id": 2704,
+                "name": "Jéssica Rembinski",
+                "classification": "student",
+                "weighted_degree": 78,
+                "degree": 53
             },
             {
                 "id": 2707,
                 "name": "João Medeiros Neto",
                 "classification": "student",
-                "weighted_degree": 75,
-                "degree": 52
+                "weighted_degree": 77,
+                "degree": 53
             },
             {
                 "id": 2726,
                 "name": "Priscila da Silva Lacchine",
                 "classification": "student",
-                "weighted_degree": 75,
-                "degree": 52
+                "weighted_degree": 77,
+                "degree": 53
+            },
+            {
+                "id": 442,
+                "name": "Marlon Carlos Franca",
+                "classification": "researcher",
+                "weighted_degree": 74,
+                "degree": 54
             },
             {
                 "id": 9148,
@@ -127,64 +134,57 @@
                 "id": 2725,
                 "name": "Paulo Henrique Honorato Salla",
                 "classification": "student",
-                "weighted_degree": 70,
-                "degree": 52
+                "weighted_degree": 71,
+                "degree": 53
             },
             {
                 "id": 2689,
                 "name": "Alan Alvino Falcão Zooca",
                 "classification": "student",
-                "weighted_degree": 69,
-                "degree": 50
-            },
-            {
-                "id": 2699,
-                "name": "Helder Rodrigues Ribeiro",
-                "classification": "student",
-                "weighted_degree": 67,
-                "degree": 50
+                "weighted_degree": 70,
+                "degree": 51
             },
             {
                 "id": 2697,
                 "name": "Gisele Ferreira Mendonça",
                 "classification": "student",
-                "weighted_degree": 66,
-                "degree": 50
+                "weighted_degree": 68,
+                "degree": 51
+            },
+            {
+                "id": 2699,
+                "name": "Helder Rodrigues Ribeiro",
+                "classification": "student",
+                "weighted_degree": 68,
+                "degree": 51
             },
             {
                 "id": 2674,
                 "name": "João Victor Ferreira Pinto",
                 "classification": "student",
-                "weighted_degree": 64,
-                "degree": 51
+                "weighted_degree": 66,
+                "degree": 52
             },
             {
                 "id": 2677,
                 "name": "Ryan Henriques Torres",
                 "classification": "student",
-                "weighted_degree": 64,
-                "degree": 54
+                "weighted_degree": 65,
+                "degree": 55
             },
             {
                 "id": 2702,
                 "name": "Jamile Figueiredo Prando",
                 "classification": "student",
-                "weighted_degree": 64,
-                "degree": 50
+                "weighted_degree": 65,
+                "degree": 51
             },
             {
                 "id": 2678,
                 "name": "Thaís de Souza Pastor",
                 "classification": "student",
-                "weighted_degree": 62,
-                "degree": 50
-            },
-            {
-                "id": 427,
-                "name": "Jose Claudio Valbuza",
-                "classification": "researcher",
-                "weighted_degree": 59,
-                "degree": 50
+                "weighted_degree": 64,
+                "degree": 51
             }
         ]
     },
@@ -408,8 +408,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Montanha",
-                "degree": 37,
-                "weighted_degree": 37,
+                "degree": 38,
+                "weighted_degree": 40,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 6181
@@ -733,8 +733,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 14,
-                "weighted_degree": 24,
+                "degree": 15,
+                "weighted_degree": 25,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 3149
@@ -746,8 +746,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 48,
-                "weighted_degree": 56,
+                "degree": 49,
+                "weighted_degree": 57,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2665
@@ -759,8 +759,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 51,
+                "degree": 48,
+                "weighted_degree": 52,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2666
@@ -772,8 +772,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2667
@@ -785,8 +785,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 51,
+                "degree": 48,
+                "weighted_degree": 52,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2668
@@ -794,12 +794,12 @@
             {
                 "name": "Esthefany Azevedo Serpa Ribeiro",
                 "classification": "student",
-                "classification_confidence": "high",
+                "classification_confidence": "medium",
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2669
@@ -824,8 +824,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2671
@@ -837,8 +837,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 49,
-                "weighted_degree": 56,
+                "degree": 50,
+                "weighted_degree": 57,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2672
@@ -850,8 +850,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 51,
-                "weighted_degree": 64,
+                "degree": 52,
+                "weighted_degree": 66,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2674
@@ -863,8 +863,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2675
@@ -876,8 +876,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 54,
-                "weighted_degree": 64,
+                "degree": 55,
+                "weighted_degree": 65,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2677
@@ -889,8 +889,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 50,
-                "weighted_degree": 62,
+                "degree": 51,
+                "weighted_degree": 64,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2678
@@ -902,8 +902,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 157,
-                "weighted_degree": 577,
+                "degree": 158,
+                "weighted_degree": 585,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 120
@@ -928,8 +928,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 52,
-                "weighted_degree": 81,
+                "degree": 53,
+                "weighted_degree": 82,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2687
@@ -941,8 +941,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 50,
-                "weighted_degree": 69,
+                "degree": 51,
+                "weighted_degree": 70,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2689
@@ -954,8 +954,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 53,
+                "degree": 48,
+                "weighted_degree": 54,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2691
@@ -967,8 +967,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 48,
-                "weighted_degree": 58,
+                "degree": 49,
+                "weighted_degree": 59,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2692
@@ -980,8 +980,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2693
@@ -993,8 +993,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 51,
+                "degree": 48,
+                "weighted_degree": 52,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2694
@@ -1006,8 +1006,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2696
@@ -1019,8 +1019,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 50,
-                "weighted_degree": 66,
+                "degree": 51,
+                "weighted_degree": 68,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2697
@@ -1032,8 +1032,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 50,
-                "weighted_degree": 67,
+                "degree": 51,
+                "weighted_degree": 68,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2699
@@ -1045,8 +1045,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 55,
+                "degree": 48,
+                "weighted_degree": 56,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2701
@@ -1058,8 +1058,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 50,
-                "weighted_degree": 64,
+                "degree": 51,
+                "weighted_degree": 65,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2702
@@ -1071,8 +1071,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2703
@@ -1084,8 +1084,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 52,
-                "weighted_degree": 77,
+                "degree": 53,
+                "weighted_degree": 78,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2704
@@ -1097,8 +1097,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 52,
+                "degree": 48,
+                "weighted_degree": 53,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2705
@@ -1110,8 +1110,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 48,
-                "weighted_degree": 58,
+                "degree": 49,
+                "weighted_degree": 59,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2706
@@ -1123,8 +1123,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 52,
-                "weighted_degree": 75,
+                "degree": 53,
+                "weighted_degree": 77,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2707
@@ -1149,8 +1149,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 51,
+                "degree": 48,
+                "weighted_degree": 52,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2709
@@ -1162,8 +1162,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2710
@@ -1175,8 +1175,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 55,
+                "degree": 48,
+                "weighted_degree": 56,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2711
@@ -1188,8 +1188,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 51,
+                "degree": 48,
+                "weighted_degree": 52,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2712
@@ -1201,8 +1201,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 53,
+                "degree": 48,
+                "weighted_degree": 54,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2713
@@ -1227,8 +1227,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 48,
-                "weighted_degree": 58,
+                "degree": 49,
+                "weighted_degree": 59,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2716
@@ -1240,8 +1240,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 50,
+                "degree": 48,
+                "weighted_degree": 51,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2718
@@ -1253,8 +1253,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 49,
+                "degree": 48,
+                "weighted_degree": 50,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2719
@@ -1266,8 +1266,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 54,
+                "degree": 48,
+                "weighted_degree": 55,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2720
@@ -1279,8 +1279,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 51,
+                "degree": 48,
+                "weighted_degree": 52,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2721
@@ -1292,8 +1292,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 52,
-                "weighted_degree": 76,
+                "degree": 53,
+                "weighted_degree": 79,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2722
@@ -1305,8 +1305,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 50,
-                "weighted_degree": 57,
+                "degree": 51,
+                "weighted_degree": 58,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2723
@@ -1318,8 +1318,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 55,
+                "degree": 48,
+                "weighted_degree": 56,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2724
@@ -1331,8 +1331,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 52,
-                "weighted_degree": 70,
+                "degree": 53,
+                "weighted_degree": 71,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2725
@@ -1344,8 +1344,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 52,
-                "weighted_degree": 75,
+                "degree": 53,
+                "weighted_degree": 77,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2726
@@ -1357,8 +1357,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 49,
-                "weighted_degree": 53,
+                "degree": 50,
+                "weighted_degree": 54,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2727
@@ -1383,8 +1383,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 47,
-                "weighted_degree": 51,
+                "degree": 48,
+                "weighted_degree": 52,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2731
@@ -1487,8 +1487,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Piúma",
-                "degree": 3,
-                "weighted_degree": 5,
+                "degree": 4,
+                "weighted_degree": 8,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 208
@@ -1617,8 +1617,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 3,
-                "weighted_degree": 5,
+                "degree": 4,
+                "weighted_degree": 6,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 3858
@@ -1643,8 +1643,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 56,
-                "weighted_degree": 92,
+                "degree": 57,
+                "weighted_degree": 94,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 278
@@ -1656,8 +1656,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": "Alegre",
-                "degree": 20,
-                "weighted_degree": 36,
+                "degree": 21,
+                "weighted_degree": 38,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2850
@@ -1669,8 +1669,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
-                "degree": 19,
-                "weighted_degree": 44,
+                "degree": 20,
+                "weighted_degree": 45,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 11559
@@ -1838,8 +1838,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 89,
-                "weighted_degree": 121,
+                "degree": 90,
+                "weighted_degree": 122,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 400
@@ -1890,8 +1890,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 50,
-                "weighted_degree": 59,
+                "degree": 51,
+                "weighted_degree": 60,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 427
@@ -1908,6 +1908,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 17844
+            },
+            {
+                "name": "Marlon Carlos Franca",
+                "classification": "researcher",
+                "classification_confidence": "high",
+                "was_student": false,
+                "was_staff": true,
+                "campus_name": "Piúma",
+                "degree": 54,
+                "weighted_degree": 74,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 442
             },
             {
                 "name": "Alexandre Gomes Fontes",
@@ -5120,6 +5133,18 @@
                 ],
                 "source": 6181,
                 "target": 278
+            },
+            {
+                "weight": 3,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 6181,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -9709,6 +9734,17 @@
                     "initiative"
                 ],
                 "source": 3149,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 3149,
                 "target": 2674
             },
             {
@@ -9847,6 +9883,17 @@
                 ],
                 "source": 2665,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2665,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -10354,6 +10401,17 @@
                     "research_group"
                 ],
                 "source": 2666,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2666,
                 "target": 2667
             },
             {
@@ -10862,6 +10920,17 @@
                     "research_group"
                 ],
                 "source": 2667,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2667,
                 "target": 2668
             },
             {
@@ -11359,6 +11428,17 @@
                     "research_group"
                 ],
                 "source": 2668,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2668,
                 "target": 2669
             },
             {
@@ -11835,6 +11915,17 @@
                 ],
                 "source": 2669,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2669,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -12332,6 +12423,17 @@
                     "research_group"
                 ],
                 "source": 2671,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2671,
                 "target": 2672
             },
             {
@@ -12819,6 +12921,17 @@
                     "research_group"
                 ],
                 "source": 2672,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2672,
                 "target": 2674
             },
             {
@@ -13218,6 +13331,18 @@
                 ],
                 "source": 2674,
                 "target": 120
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 2674,
+                "target": 442
             },
             {
                 "weight": 2,
@@ -13741,6 +13866,17 @@
                     "research_group"
                 ],
                 "source": 2675,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2675,
                 "target": 2677
             },
             {
@@ -14227,6 +14363,17 @@
                     "research_group"
                 ],
                 "source": 2677,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2677,
                 "target": 2678
             },
             {
@@ -14615,6 +14762,18 @@
                 ],
                 "source": 2678,
                 "target": 120
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 2678,
+                "target": 442
             },
             {
                 "weight": 2,
@@ -15120,6 +15279,18 @@
                 ],
                 "source": 120,
                 "target": 2850
+            },
+            {
+                "weight": 8,
+                "initiative_count": 6,
+                "research_group_count": 2,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 120,
+                "target": 442
             },
             {
                 "weight": 6,
@@ -16414,6 +16585,17 @@
                     "research_group"
                 ],
                 "source": 2687,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2687,
                 "target": 2689
             },
             {
@@ -16835,6 +17017,17 @@
                     "research_group"
                 ],
                 "source": 2689,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2689,
                 "target": 2691
             },
             {
@@ -17190,6 +17383,17 @@
                 ],
                 "source": 2691,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2691,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -17564,6 +17768,17 @@
                     "research_group"
                 ],
                 "source": 2692,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2692,
                 "target": 2693
             },
             {
@@ -17905,6 +18120,17 @@
                     "research_group"
                 ],
                 "source": 2693,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2693,
                 "target": 2694
             },
             {
@@ -18246,6 +18472,17 @@
                     "research_group"
                 ],
                 "source": 2694,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2694,
                 "target": 2696
             },
             {
@@ -18576,6 +18813,17 @@
                     "research_group"
                 ],
                 "source": 2696,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2696,
                 "target": 2697
             },
             {
@@ -18852,6 +19100,18 @@
                 ],
                 "source": 2696,
                 "target": 2731
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 2697,
+                "target": 442
             },
             {
                 "weight": 2,
@@ -19287,6 +19547,17 @@
                     "research_group"
                 ],
                 "source": 2699,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2699,
                 "target": 2701
             },
             {
@@ -19598,6 +19869,17 @@
                     "research_group"
                 ],
                 "source": 2701,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2701,
                 "target": 2703
             },
             {
@@ -19865,6 +20147,17 @@
                 ],
                 "source": 2702,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2702,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -20151,6 +20444,17 @@
                 ],
                 "source": 2703,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2703,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -20492,6 +20796,17 @@
                     "research_group"
                 ],
                 "source": 2704,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2704,
                 "target": 2705
             },
             {
@@ -20746,6 +21061,17 @@
                     "research_group"
                 ],
                 "source": 2705,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2705,
                 "target": 2706
             },
             {
@@ -20978,6 +21304,17 @@
                 ],
                 "source": 2706,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2706,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -21234,6 +21571,18 @@
                 ],
                 "source": 2707,
                 "target": 11559
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 2707,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -21488,6 +21837,17 @@
                     "research_group"
                 ],
                 "source": 2709,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2709,
                 "target": 2710
             },
             {
@@ -21697,6 +22057,17 @@
                     "research_group"
                 ],
                 "source": 2710,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2710,
                 "target": 2711
             },
             {
@@ -21907,6 +22278,17 @@
                     "research_group"
                 ],
                 "source": 2711,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2711,
                 "target": 2712
             },
             {
@@ -22083,6 +22465,17 @@
                     "research_group"
                 ],
                 "source": 2712,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2712,
                 "target": 2713
             },
             {
@@ -22249,6 +22642,17 @@
                 ],
                 "source": 2713,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2713,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -22448,6 +22852,17 @@
                     "research_group"
                 ],
                 "source": 2716,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2716,
                 "target": 2718
             },
             {
@@ -22602,6 +23017,17 @@
                     "research_group"
                 ],
                 "source": 2718,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2718,
                 "target": 2719
             },
             {
@@ -22745,6 +23171,17 @@
                     "research_group"
                 ],
                 "source": 2719,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2719,
                 "target": 2720
             },
             {
@@ -22877,6 +23314,17 @@
                     "research_group"
                 ],
                 "source": 2720,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2720,
                 "target": 2721
             },
             {
@@ -22988,6 +23436,17 @@
                 ],
                 "source": 2721,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2721,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -23111,6 +23570,18 @@
                 ],
                 "source": 2722,
                 "target": 11559
+            },
+            {
+                "weight": 3,
+                "initiative_count": 2,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 2722,
+                "target": 442
             },
             {
                 "weight": 2,
@@ -23242,6 +23713,17 @@
                     "research_group"
                 ],
                 "source": 2723,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2723,
                 "target": 2724
             },
             {
@@ -23353,6 +23835,17 @@
                 ],
                 "source": 2724,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2724,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -23495,6 +23988,17 @@
                     "research_group"
                 ],
                 "source": 2725,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2725,
                 "target": 2726
             },
             {
@@ -23552,6 +24056,18 @@
                 ],
                 "source": 2726,
                 "target": 11559
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 2726,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -23650,6 +24166,17 @@
                     "research_group"
                 ],
                 "source": 2727,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 2727,
                 "target": 2731
             },
             {
@@ -23715,6 +24242,17 @@
                 "relation_types": [
                     "research_group"
                 ],
+                "source": 2731,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
                 "source": 4285,
                 "target": 4296
             },
@@ -23761,6 +24299,18 @@
                 ],
                 "source": 4298,
                 "target": 427
+            },
+            {
+                "weight": 3,
+                "initiative_count": 2,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 208,
+                "target": 442
             },
             {
                 "weight": 3,
@@ -24234,6 +24784,17 @@
             },
             {
                 "weight": 1,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 3858,
+                "target": 442
+            },
+            {
+                "weight": 1,
                 "initiative_count": 0,
                 "research_group_count": 1,
                 "advisorship_count": 0,
@@ -24266,6 +24827,18 @@
                 ],
                 "source": 278,
                 "target": 2850
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 278,
+                "target": 442
             },
             {
                 "weight": 4,
@@ -24338,6 +24911,17 @@
                 "target": 400
             },
             {
+                "weight": 2,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 2850,
+                "target": 442
+            },
+            {
                 "weight": 1,
                 "initiative_count": 1,
                 "research_group_count": 0,
@@ -24391,6 +24975,17 @@
                 ],
                 "source": 11559,
                 "target": 452
+            },
+            {
+                "weight": 1,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 11559,
+                "target": 442
             },
             {
                 "weight": 1,
@@ -24767,6 +25362,28 @@
                 ],
                 "source": 400,
                 "target": 427
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 400,
+                "target": 442
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 427,
+                "target": 442
             },
             {
                 "weight": 2,

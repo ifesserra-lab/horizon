@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-21T14:57:47.790034+00:00",
+        "generated_at": "2026-12-26T13:11:33.546161+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Grupo de Pesquisa em Informática Aplicada - GPIA",
                 "short_name": null,
                 "member_count": 29,
-                "expanded_node_count": 97,
-                "advisorship_neighbor_count": 68
+                "expanded_node_count": 100,
+                "advisorship_neighbor_count": 71
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 97,
-        "edges": 507,
+        "nodes": 100,
+        "edges": 510,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 97,
+        "largest_component_size": 100,
         "relation_event_totals": {
-            "initiative": 228,
+            "initiative": 231,
             "research_group": 408,
-            "advisorship": 95
+            "advisorship": 98
         },
         "edge_relation_presence": {
-            "initiative": 177,
+            "initiative": 180,
             "research_group": 408,
-            "advisorship": 90
+            "advisorship": 93
         },
         "classification_distribution": {
-            "student": 84,
+            "student": 87,
             "researcher": 13
         },
         "top_people_by_weighted_degree": [
@@ -57,8 +57,8 @@
                 "id": 4154,
                 "name": "Pedro David Netto Silveira",
                 "classification": "researcher",
-                "weighted_degree": 109,
-                "degree": 59
+                "weighted_degree": 115,
+                "degree": 62
             },
             {
                 "id": 4152,
@@ -330,8 +330,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Alegre",
-                "degree": 59,
-                "weighted_degree": 109,
+                "degree": 62,
+                "weighted_degree": 115,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 4154
@@ -636,6 +636,32 @@
                 "id": 4177
             },
             {
+                "name": "Felipe Abdalla Tiradentes de Souza",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 21069
+            },
+            {
+                "name": "João Santolin Azevedo",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 21070
+            },
+            {
                 "name": "Miquéias Silva Martins",
                 "classification": "student",
                 "classification_confidence": "medium",
@@ -647,6 +673,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 10324
+            },
+            {
+                "name": "Guilherme Zequini Biancardi",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 21071
             },
             {
                 "name": "Sávio Da Silva Berilli",
@@ -3268,6 +3307,42 @@
                 ],
                 "source": 4154,
                 "target": 16711
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 4154,
+                "target": 21069
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 4154,
+                "target": 21070
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 4154,
+                "target": 21071
             },
             {
                 "weight": 1,

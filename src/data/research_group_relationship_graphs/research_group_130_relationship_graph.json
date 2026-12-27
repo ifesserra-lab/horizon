@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-21T14:57:45.364698+00:00",
+        "generated_at": "2026-12-26T13:11:31.131912+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -33,12 +33,12 @@
         "largest_component_size": 38,
         "relation_event_totals": {
             "initiative": 109,
-            "research_group": 105,
+            "research_group": 106,
             "advisorship": 45
         },
         "edge_relation_presence": {
             "initiative": 56,
-            "research_group": 101,
+            "research_group": 102,
             "advisorship": 35
         },
         "classification_distribution": {
@@ -138,6 +138,13 @@
                 "degree": 12
             },
             {
+                "id": 125,
+                "name": "Marco Antonio De Souza Leite Cuadros",
+                "classification": "researcher",
+                "weighted_degree": 14,
+                "degree": 4
+            },
+            {
                 "id": 4386,
                 "name": "Mateus Falcão",
                 "classification": "student",
@@ -150,13 +157,6 @@
                 "classification": "student",
                 "weighted_degree": 14,
                 "degree": 8
-            },
-            {
-                "id": 125,
-                "name": "Marco Antonio De Souza Leite Cuadros",
-                "classification": "researcher",
-                "weighted_degree": 13,
-                "degree": 4
             },
             {
                 "id": 4348,
@@ -669,7 +669,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 2,
-                "weighted_degree": 6,
+                "weighted_degree": 7,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 124
@@ -682,7 +682,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 4,
-                "weighted_degree": 13,
+                "weighted_degree": 14,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 125
@@ -2211,12 +2211,13 @@
                 "target": 4349
             },
             {
-                "weight": 4,
+                "weight": 5,
                 "initiative_count": 4,
-                "research_group_count": 0,
+                "research_group_count": 1,
                 "advisorship_count": 0,
                 "relation_types": [
-                    "initiative"
+                    "initiative",
+                    "research_group"
                 ],
                 "source": 124,
                 "target": 125
